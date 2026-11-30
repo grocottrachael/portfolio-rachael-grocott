@@ -383,7 +383,7 @@ export const caseStudies: CaseStudy[] = [
       'Charts made with the Graphy SDK end up in all sorts of boxes, from full-width dashboards to a corner of a slide. At small sizes they were falling apart. I turned “charts break when they’re small” into something we could measure, then fixed it in five rounds of review, taking our test charts from 39 out of 70 passing to 62.',
     facts: [
       { label: 'Role', value: 'Product designer, working with our engineers' },
-      { label: 'When', value: 'Five days, November 2026' },
+      { label: 'When', value: '25 to 30 November 2026' },
       { label: 'Tested on', value: '14 real SDK charts at 5 widths' },
       { label: 'I work in', value: 'Claude, on the real SDK' },
     ],
@@ -476,7 +476,7 @@ export const caseStudies: CaseStudy[] = [
         numbered: true,
         items: [
           { title: 'Build the test bed', body: 'Recorded everything that broke. No fixes yet, just the evidence.' },
-          { title: 'Fit in the box', body: 'The box never grows, and the chart gets a guaranteed minimum height. Other text gives way in a fixed order, and anything dropped moves behind an ⓘ. Notes too narrow to read become a marker on the data point.' },
+          { title: 'The box is the contract', body: 'The box never grows, and the chart gets a guaranteed minimum height. Other text gives way in a fixed order, and anything dropped moves behind an ⓘ. Notes too narrow to read become a marker on the data point.' },
           { title: 'Less padding, keep the title', body: 'Outer padding was a fixed 24px; now it scales from 8 to 24px with the width. The title is never removed: at its smallest it’s cut to one line, with the full text in the ⓘ.' },
           { title: 'A compact mode', body: 'For boxes under 420px: smaller text, no axis titles or data labels, shorter category labels (J F M, Q1, UK) and the top 6 bars in a ranking.' },
           { title: 'One written order', body: 'Everything above, written down as one give-way order that engineers can build from.' },
@@ -485,7 +485,7 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'pivot',
         before: { label: 'Before', title: 'The chart shrinks to fit the text', body: 'Every piece of text kept its space, so the chart got whatever was left over.' },
-        after: { label: 'After', title: 'The text gives way to the chart', body: 'The chart keeps 60% of the box, and the text steps aside in a fixed order.' },
+        after: { label: 'After', title: 'The box is the contract', body: 'The chart keeps 60% of the box, and the text steps aside in a fixed order.' },
       },
       {
         type: 'chapter',
@@ -598,7 +598,7 @@ export const caseStudies: CaseStudy[] = [
         heading: 'The 8 still failing',
         body: (
           <p>
-            All 8 are boxes under about 230 pixels tall with a legend. The title, legend and source take about 95 pixels between them, which doesn&rsquo;t leave enough room. Whether to drop the legend at that size or lower the target is still an open decision, and I&rsquo;d rather show that than hide it.
+            All 8 are boxes under about 230 pixels tall with a legend. The title, legend and source take about 95 pixels between them, which doesn&rsquo;t leave enough room. The open decision is whether a tiny box can swap its legend for labels on the lines themselves, or whether the target drops at that size. The test bed will score it either way, and I&rsquo;d rather show that than hide it.
           </p>
         ),
       },
@@ -616,6 +616,27 @@ export const caseStudies: CaseStudy[] = [
           { title: '4 bugs found', body: 'A category axis hiding all its labels instead of some, the first date clipped at the left edge, overprinting stack totals, and the donut total disappearing when small.' },
           { title: 'A live prototype', body: 'All 70 charts at every width, with each fix switchable, to compare with the SDK today.' },
         ],
+      },
+      {
+        type: 'chapter',
+        label: 'How I worked',
+        heading: 'What made it fast',
+        body: (
+          <>
+            <p>
+              <strong>Measure before fixing.</strong> The test bed came first, so every change was judged against the same 70 charts and the same rule.
+            </p>
+            <p>
+              <strong>Make failure visible.</strong> Every chart showed its own height against the target, in green or red. Reviews became &ldquo;why is that one red?&rdquo;, not a debate about taste.
+            </p>
+            <p>
+              <strong>Turn feedback into rules.</strong> Each comment became a rule for every chart, like &ldquo;the title is never removed&rdquo;, rather than a fix for one.
+            </p>
+            <p>
+              <strong>Check everything before review.</strong> From round four, every chart was checked by hand before it went back to the team.
+            </p>
+          </>
+        ),
       },
     ],
   },
