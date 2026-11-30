@@ -6,7 +6,6 @@ const LiveCharts = lazy(() => import('../components/LiveCharts'));
 const LiveEdit = lazy(() => import('../components/LiveEdit'));
 const ClaudeMock = lazy(() => import('../components/ClaudeMock'));
 const DashBefore = lazy(() => import('../components/DashBefore'));
-const GiveWay = lazy(() => import('../components/GiveWay'));
 const DashAfter = lazy(() => import('../components/DashBefore').then((m) => ({ default: m.DashAfter })));
 import { caseStudies, type Block, type CaseStudy as Study, type Img } from '../content/caseStudies';
 
@@ -185,17 +184,6 @@ function Blocks({ block, bg, id, tight }: { block: Block; bg: string; id?: strin
           <div className="p-2.5 sm:p-4 md:p-6" style={{ background: bg }}>
             <Suspense fallback={<div className="aspect-[2/1]" />}>
               <DashBefore />
-            </Suspense>
-          </div>
-          {block.caption && <Caption>{block.caption}</Caption>}
-        </figure>
-      );
-    case 'giveWay':
-      return (
-        <figure>
-          <div className="p-5 md:p-8" style={{ background: bg }}>
-            <Suspense fallback={<div className="aspect-[4/3]" />}>
-              <GiveWay />
             </Suspense>
           </div>
           {block.caption && <Caption>{block.caption}</Caption>}
