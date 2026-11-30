@@ -75,7 +75,7 @@ const gSizes: Record<string, [number, number]> = {"default-brick": [1224, 790], 
 const crSizes: Record<string, [number, number]> = {"diary": [780, 1328], "type": [780, 986], "search": [780, 1328], "diary-tags": [780, 1328], "kitchen": [780, 1328], "progress-last": [780, 1328]};
 const cr = (name: string, alt: string): Img => ({ src: `/work/crumbs/${name}.webp`, alt, w: crSizes[name][0], h: crSizes[name][1] });
 /* Charts at any size: screenshots from the test bed, each card showing a chart at two small sizes */
-const rSizes: Record<string, [number, number]> = {"annotated-after": [1358, 830], "annotated-before": [1358, 750], "hbar-after": [1358, 790], "hbar-before": [1358, 750], "multiline-after": [1358, 830], "stacked-after": [1358, 826], "stacked-before": [1358, 718], "testbed-before": [1530, 1304]};
+const rSizes: Record<string, [number, number]> = {"annotated-after": [1358, 830], "annotated-before": [1358, 750], "hbar-after": [1358, 790], "hbar-before": [1358, 750], "multiline-after": [1358, 830], "stacked-after": [1358, 826], "stacked-before": [1358, 718], "testbed-before": [1530, 1304], "testbed-after": [1185, 1307]};
 const r = (name: string, alt: string): Img => ({ src: `/work/graphy-responsive/${name}.webp`, alt, w: rSizes[name][0], h: rSizes[name][1] });
 const g = (name: string, alt: string): Img => ({ src: `/work/graphy/${name}.webp`, alt, w: gSizes[name][0], h: gSizes[name][1] });
 
@@ -574,6 +574,11 @@ export const caseStudies: CaseStudy[] = [
             Same 70 charts, same pass rule. With the SDK as it ships today, 39 pass. With the final rules, 62 do. At the smallest width, the charts get their space back:
           </p>
         ),
+      },
+      {
+        type: 'figure',
+        images: [r('testbed-after', 'The same test bed at 375 pixels wide with Fit in box switched on: nine charts with full-height plots, each passing its target and listing what gave way')],
+        caption: 'The same test bed at 375px, with Fit in box switched on. Every chart passes, and each card lists what gave way to get there.',
       },
       {
         type: 'figure',
