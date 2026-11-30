@@ -419,7 +419,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'figure',
-        images: [r('annotated-before', 'Today: an annotated column chart at two small sizes. The title, subtitle, note and caption fill the box, and the chart is squashed to 37 and 75 pixels tall, marked in red')],
+        images: [r('annotated-before', 'Today: an annotated column chart at two small sizes. The title, subtitle, note and caption fill the box, and the chart is squashed to 37 and 75 pixels tall')],
         caption: 'Today, at two small sizes. The text keeps all its space and the chart gets what’s left: 37px tall, against a target of 130.',
       },
       {
@@ -461,7 +461,7 @@ export const caseStudies: CaseStudy[] = [
         items: [
           { title: '14 charts × 5 widths', body: '280, 375, 600, 900 and 1280 pixels wide, all at 4:3. That’s 70 charts every time I ran it.' },
           { title: 'One pass rule', body: 'The chart area keeps at least 60% of the box height. Anything less, and the chart has lost to its own labels.' },
-          { title: 'Green or red', body: 'Every chart shows its chart height against the target, so a failure is obvious at a glance.' },
+          { title: 'Pass or fail, at a glance', body: 'Every chart shows how tall it is against the target, and whether it passes, so a failure is obvious without measuring.' },
           { title: 'Today vs. my fixes', body: 'Every fix can be switched on and off, so we could always compare it with the SDK as it ships today.' },
         ],
       },
@@ -566,7 +566,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'figure',
-        images: [r('annotated-after', 'With the rules: the same annotated column chart. The title is cut to one line, the note and caption have moved behind an info button, and the chart is 134 pixels tall, marked in green')],
+        images: [r('annotated-after', 'With the rules: the same annotated column chart. The title is cut to one line, the note and caption have moved behind an info button, and the chart is 134 pixels tall')],
         caption: 'The same chart with the rules. The title is cut to one line, the rest moves behind the ⓘ, and the chart is 134px tall. Each card lists what gave way.',
       },
       {
@@ -627,7 +627,7 @@ export const caseStudies: CaseStudy[] = [
               <strong>Measure before fixing.</strong> The test bed came first, so every change was judged against the same 70 charts and the same rule.
             </p>
             <p>
-              <strong>Make failure visible.</strong> Every chart showed its own height against the target, in green or red. Reviews became &ldquo;why is that one red?&rdquo;, not a debate about taste.
+              <strong>Make failure visible.</strong> Every chart showed its own height against the target, and whether it passed. Reviews became &ldquo;why is that one failing?&rdquo;, not a debate about taste.
             </p>
             <p>
               <strong>Turn feedback into rules.</strong> Each comment became a rule for every chart, like &ldquo;the title is never removed&rdquo;, rather than a fix for one.
