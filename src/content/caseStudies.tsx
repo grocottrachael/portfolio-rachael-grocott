@@ -72,6 +72,9 @@ const gSizes: Record<string, [number, number]> = {"default-brick": [1224, 790], 
 /* A Graphy image: every chart here is drawn with the real Graphy SDK, on the SDK's own public npm downloads */
 const crSizes: Record<string, [number, number]> = {"diary": [780, 1328], "type": [780, 986], "search": [780, 1328], "diary-tags": [780, 1328], "kitchen": [780, 1328], "progress-last": [780, 1328]};
 const cr = (name: string, alt: string): Img => ({ src: `/work/crumbs/${name}.webp`, alt, w: crSizes[name][0], h: crSizes[name][1] });
+/* Charts at any size: screenshots from the test bed, each card showing a chart at two small sizes */
+const rSizes: Record<string, [number, number]> = {"annotated-after": [1358, 830], "annotated-before": [1358, 750], "grouped-after": [1358, 826], "grouped-before": [1358, 718], "hbar-after": [1358, 790]};
+const r = (name: string, alt: string): Img => ({ src: `/work/graphy-responsive/${name}.webp`, alt, w: rSizes[name][0], h: rSizes[name][1] });
 const g = (name: string, alt: string): Img => ({ src: `/work/graphy/${name}.webp`, alt, w: gSizes[name][0], h: gSizes[name][1] });
 
 export const caseStudies: CaseStudy[] = [
@@ -414,6 +417,16 @@ export const caseStudies: CaseStudy[] = [
           </>
         ),
       },
+      {
+        type: 'figure',
+        images: [r('annotated-before', 'Today: an annotated column chart at two small sizes. The title, subtitle, note and caption fill the box, and the chart is squashed to 37 and 75 pixels tall, marked in red')],
+        caption: 'Today, at two small sizes. The text keeps all its space and the chart gets what’s left: 37px tall, against a target of 130.',
+      },
+      {
+        type: 'figure',
+        images: [r('grouped-before', 'Today: a grouped column chart at two small sizes, with the bars flattened to a thin strip under the title, legend and an arrow')],
+        caption: 'The same at the other end of the test bed: the bars are flattened to a strip, and the axis labels overprint.',
+      },
       { type: 'quote', text: 'We should never not see the chart.' },
       {
         type: 'text',
@@ -545,6 +558,21 @@ export const caseStudies: CaseStudy[] = [
             Same 70 charts, same pass rule. With the SDK as it ships today, 39 pass. With the final rules, 62 do. At the smallest width, the charts get their space back:
           </p>
         ),
+      },
+      {
+        type: 'figure',
+        images: [r('annotated-after', 'With the rules: the same annotated column chart. The title is cut to one line, the note and caption have moved behind an info button, and the chart is 134 pixels tall, marked in green')],
+        caption: 'The same chart with the rules. The title is cut to one line, the rest moves behind the ⓘ, and the chart is 134px tall. Each card lists what gave way.',
+      },
+      {
+        type: 'figure',
+        images: [r('grouped-after', 'With the rules: the grouped column chart with full-height bars, a legend that collapses to “+1”, and short quarter labels')],
+        caption: 'The legend collapses to “+1” and quarters shorten to Q1. At the smallest size this one still just misses: it’s one of the 8 with a legend in a short box.',
+      },
+      {
+        type: 'figure',
+        images: [r('hbar-after', 'With the rules: a horizontal bar chart with long country names shortened, such as DR Con… and NZ, and readable labels')],
+        caption: 'Long country names are shortened, so the labels are readable again.',
       },
       {
         type: 'stats',
