@@ -73,7 +73,7 @@ const gSizes: Record<string, [number, number]> = {"default-brick": [1224, 790], 
 const crSizes: Record<string, [number, number]> = {"diary": [780, 1328], "type": [780, 986], "search": [780, 1328], "diary-tags": [780, 1328], "kitchen": [780, 1328], "progress-last": [780, 1328]};
 const cr = (name: string, alt: string): Img => ({ src: `/work/crumbs/${name}.webp`, alt, w: crSizes[name][0], h: crSizes[name][1] });
 /* Charts at any size: screenshots from the test bed, each card showing a chart at two small sizes */
-const rSizes: Record<string, [number, number]> = {"annotated-after": [1358, 830], "annotated-before": [1358, 750], "grouped-after": [1358, 826], "grouped-before": [1358, 718], "hbar-after": [1358, 790]};
+const rSizes: Record<string, [number, number]> = {"annotated-after": [1358, 830], "annotated-before": [1358, 750], "hbar-after": [1358, 790], "hbar-before": [1358, 750], "multiline-after": [1358, 830], "stacked-after": [1358, 826], "stacked-before": [1358, 718]};
 const r = (name: string, alt: string): Img => ({ src: `/work/graphy-responsive/${name}.webp`, alt, w: rSizes[name][0], h: rSizes[name][1] });
 const g = (name: string, alt: string): Img => ({ src: `/work/graphy/${name}.webp`, alt, w: gSizes[name][0], h: gSizes[name][1] });
 
@@ -424,8 +424,13 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'figure',
-        images: [r('grouped-before', 'Today: a grouped column chart at two small sizes, with the bars flattened to a thin strip under the title, legend and an arrow')],
-        caption: 'The same at the other end of the test bed: the bars are flattened to a strip, and the axis labels overprint.',
+        images: [r('stacked-before', 'Today: a stacked column chart where every total prints on top of the next, into an unreadable line of numbers')],
+        caption: 'Stack totals print over each other until they’re an unreadable line of numbers.',
+      },
+      {
+        type: 'figure',
+        images: [r('hbar-before', 'Today: a horizontal bar chart where the country names have disappeared and the percentage labels pile on top of each other')],
+        caption: 'On horizontal bars, the long country names disappear completely, and the values pile up.',
       },
       { type: 'quote', text: 'We should never not see the chart.' },
       {
@@ -566,13 +571,18 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'figure',
-        images: [r('grouped-after', 'With the rules: the grouped column chart with full-height bars, a legend that collapses to “+1”, and short quarter labels')],
-        caption: 'The legend collapses to “+1” and quarters shorten to Q1. At the smallest size this one still just misses: it’s one of the 8 with a legend in a short box.',
+        images: [r('multiline-after', 'With the rules: a multi-line chart with three lines labelled directly at their ends, a short subtitle and year-only date labels')],
+        caption: 'The multi-line chart goes from 62px to 119px. The subtitle is cut to one line and the dates step down to just the year.',
       },
       {
         type: 'figure',
         images: [r('hbar-after', 'With the rules: a horizontal bar chart with long country names shortened, such as DR Con… and NZ, and readable labels')],
         caption: 'Long country names are shortened, so the labels are readable again.',
+      },
+      {
+        type: 'figure',
+        images: [r('stacked-after', 'With the rules: the stacked column chart with clear bars, single-letter month labels and the legend collapsed to “+1”')],
+        caption: 'No more overprinting. Months shorten to J F M and the legend collapses to “+1”. At the very smallest size it still just misses, as one of the 8 with a legend in a short box.',
       },
       {
         type: 'stats',
