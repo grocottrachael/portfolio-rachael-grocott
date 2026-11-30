@@ -370,6 +370,218 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
+    id: 'graphy-responsive',
+    v2: true,
+    teaser: 'Charts that still work when they’re tiny: measured on 70 charts, from 39 passing to 62.',
+    title: 'Charts at any size',
+    madeFor: 'At Graphy',
+    bg: C.accent,
+    intro:
+      'Charts made with the Graphy SDK end up in all sorts of boxes, from full-width dashboards to a corner of a slide. At small sizes they were falling apart. I turned “charts break when they’re small” into something we could measure, then fixed it in five rounds of review, taking our test charts from 39 out of 70 passing to 62.',
+    facts: [
+      { label: 'Role', value: 'Product designer, working with our engineers' },
+      { label: 'When', value: 'Five days, November 2026' },
+      { label: 'Tested on', value: '14 real SDK charts at 5 widths' },
+      { label: 'I work in', value: 'Claude, on the real SDK' },
+    ],
+    tldr: {
+      points: [
+        { label: 'The problem', body: 'At small sizes, labels overprinted each other or vanished, notes wrapped mid-word, and with a title, subtitle and source the chart itself shrank to a few pixels tall.' },
+        { label: 'What I did', body: 'Built a test bed of 70 charts with a clear pass rule, then designed a written order for what gives way first, so the chart always keeps its space.' },
+        { label: 'How I work', body: 'Five rounds of review, each with specific feedback and a specific change, and every chart checked by hand before it was shown.' },
+        { label: 'The result', body: '62 of 70 charts pass, up from 39, plus an engineering write-up, 8 asks for the SDK and 4 bugs found along the way.' },
+      ],
+      stats: [
+        { value: '39 → 62', label: 'of 70 test charts pass' },
+        { value: '37 → 134px', label: 'chart height, smallest column chart' },
+        { value: '70', label: 'charts per test run' },
+        { value: '12', label: 'SDK asks and bugs for engineering' },
+      ],
+    },
+    blocks: [
+      {
+        type: 'chapter',
+        label: 'The problem',
+        heading: 'Small charts were falling apart',
+        body: (
+          <>
+            <p>
+              I looked at our charts at the sizes people actually use them, from 280 to 480 pixels wide, and found a lot breaking. Totals on stacked bars printed over each other. Long category labels on horizontal bars disappeared. Notes wrapped mid-word, so &ldquo;relaunch&rdquo; became &ldquo;relaunc / h&rdquo;.
+            </p>
+            <p>
+              Worst of all, at 280 pixels with a title, subtitle, caption and source, there was almost no room left, and the chart itself shrank to a few pixels tall. All the text around a chart, and barely any chart.
+            </p>
+          </>
+        ),
+      },
+      { type: 'quote', text: 'We should never not see the chart.' },
+      {
+        type: 'text',
+        heading: 'And charts can’t always grow',
+        body: (
+          <p>
+            The easy fix is to make the box taller, but that isn&rsquo;t always possible. On a slide in Gamma, the space is fixed. So the chart has to work inside the space it&rsquo;s given.
+          </p>
+        ),
+      },
+      {
+        type: 'hmw',
+        items: ['make sure the chart always gets its space, whatever size the box is?', 'decide what gives way, so it’s the same answer every time?'],
+      },
+      {
+        type: 'chapter',
+        label: 'Making it measurable',
+        heading: '70 charts and one pass rule',
+        body: (
+          <p>
+            &ldquo;It looks broken&rdquo; is hard to fix and impossible to prove. So before designing anything, I built a test bed: 14 real SDK charts, from annotated columns and stacked bars to dense lines, donuts, heatmaps and a chart with 24 categories. Each one at five widths, from a phone to a full screen.
+          </p>
+        ),
+      },
+      {
+        type: 'cards',
+        items: [
+          { title: '14 charts × 5 widths', body: '280, 375, 600, 900 and 1280 pixels wide, all at 4:3. That’s 70 charts every time I ran it.' },
+          { title: 'One pass rule', body: 'The chart area keeps at least 60% of the box height. Anything less, and the chart has lost to its own labels.' },
+          { title: 'Green or red', body: 'Every chart shows its chart height against the target, so a failure is obvious at a glance.' },
+          { title: 'Today vs. my fixes', body: 'Every fix can be switched on and off, so we could always compare it with the SDK as it ships today.' },
+        ],
+      },
+      {
+        type: 'chapter',
+        label: 'Five rounds',
+        heading: 'Specific feedback, specific changes',
+        body: <p>Each round, the feedback was written down and answered with a specific change. Nothing was shown until every chart had been checked by hand.</p>,
+      },
+      {
+        type: 'cards',
+        numbered: true,
+        items: [
+          { title: 'Build the test bed', body: 'Recorded everything that broke. No fixes yet, just the evidence.' },
+          { title: 'Fit in the box', body: 'The box never grows, and the chart gets a guaranteed minimum height. Other text gives way in a fixed order, and anything dropped moves behind an ⓘ. Notes too narrow to read become a marker on the data point.' },
+          { title: 'Less padding, keep the title', body: 'Outer padding was a fixed 24px; now it scales from 8 to 24px with the width. The title is never removed: at its smallest it’s cut to one line, with the full text in the ⓘ.' },
+          { title: 'A compact mode', body: 'For boxes under 420px: smaller text, no axis titles or data labels, shorter category labels (J F M, Q1, UK) and the top 6 bars in a ranking.' },
+          { title: 'One written order', body: 'Everything above, written down as one give-way order that engineers can build from.' },
+        ],
+      },
+      {
+        type: 'pivot',
+        before: { label: 'Before', title: 'The chart shrinks to fit the text', body: 'Every piece of text kept its space, so the chart got whatever was left over.' },
+        after: { label: 'After', title: 'The text gives way to the chart', body: 'The chart keeps 60% of the box, and the text steps aside in a fixed order.' },
+      },
+      {
+        type: 'chapter',
+        label: 'The give-way order',
+        heading: 'What steps aside, and when',
+        body: (
+          <>
+            <p>The chart keeps 60% of the box height. When space runs out, things give way in this order:</p>
+            <ol className="list-decimal pl-6 space-y-1">
+              <li>Data labels off. Values stay in the tooltip.</li>
+              <li>Note text moves to the ⓘ. Highlights and lines stay.</li>
+              <li>Note marks off.</li>
+              <li>The caption moves to the ⓘ.</li>
+              <li>Axis titles off.</li>
+              <li>Text drops to its minimum: a 12px title instead of 18px, everything else a little smaller, and tighter gaps.</li>
+              <li>The subtitle is cut to one line.</li>
+              <li>The source is cut to one line.</li>
+              <li>The title is cut to two lines, then one.</li>
+              <li>The headline number goes.</li>
+              <li>The subtitle moves to the ⓘ.</li>
+            </ol>
+            <p>The title, legend and source are never removed, because a chart without them can&rsquo;t be trusted. And anything cut short or moved can still be read in full behind the ⓘ.</p>
+          </>
+        ),
+      },
+      {
+        type: 'text',
+        heading: 'Dates that fit',
+        body: (
+          <>
+            <p>
+              Date labels got their own rule. Each date axis picks the longest format that fits, stepping down a ladder: January 2025, then Jan 2025, then Jan &rsquo;25, then just Jan with the year shown once, and finally J F M when every month is ticked. The first and last labels line up with the edges instead of centring, so they never get clipped. That fixed &ldquo;n 2025&rdquo;.
+            </p>
+          </>
+        ),
+      },
+      {
+        type: 'chapter',
+        label: 'Edge cases',
+        heading: 'Where a simple rule isn’t enough',
+        body: <p>Rules like this break at the edges, so I went looking for where. A few of them:</p>,
+      },
+      {
+        type: 'cards',
+        items: [
+          { title: 'When the note is the point', body: 'A target line or a “record month” note is the whole story, so dropping it loses the meaning. Authors can mark a note as essential to keep it.' },
+          { title: 'Two value axes', body: 'Without axis titles you can’t tell which axis is which, so dual-axis charts keep their titles.' },
+          { title: 'Charts that flicker', body: 'Dropping something frees space, which brings it back, which takes the space again. Things only come back once there’s 10% to spare.' },
+          { title: 'Titles with no spaces', body: 'A URL or an ID has nowhere to break, so it falls back to cutting by character.' },
+        ],
+      },
+      {
+        type: 'chapter',
+        label: 'Shipping it in slices',
+        heading: 'An order engineers can actually build',
+        body: (
+          <>
+            <p>The whole thing is too big to build at once, so I proposed an order where each step is useful on its own:</p>
+            <ol className="list-decimal pl-6 space-y-1">
+              <li><strong>Bugs first.</strong> Small, independent, and visible in every demo today.</li>
+              <li><strong>Building blocks.</strong> Padding that scales, a minimum text size, and titles that can be cut to a set number of lines.</li>
+              <li><strong>The 60% rule.</strong> The give-way order and the ⓘ, the biggest piece.</li>
+              <li><strong>Axis labels.</strong> Thinning crowded labels and the date ladder, which can run alongside.</li>
+              <li><strong>Edge cases.</strong> These need product decisions first, so they come last.</li>
+            </ol>
+          </>
+        ),
+      },
+      {
+        type: 'chapter',
+        label: 'The result',
+        heading: 'From 39 passing to 62',
+        body: (
+          <p>
+            Same 70 charts, same pass rule. With the SDK as it ships today, 39 pass. With the final rules, 62 do. At the smallest width, the charts get their space back:
+          </p>
+        ),
+      },
+      {
+        type: 'stats',
+        items: [
+          { value: '37 → 134px', label: 'annotated column chart, at 280px wide' },
+          { value: '62 → 119px', label: 'multi-line chart' },
+          { value: '98 → 119px', label: 'horizontal bars, with readable labels again' },
+          { value: '8', label: 'still failing, and why we know' },
+        ],
+      },
+      {
+        type: 'text',
+        heading: 'The 8 still failing',
+        body: (
+          <p>
+            All 8 are boxes under about 230 pixels tall with a legend. The title, legend and source take about 95 pixels between them, which doesn&rsquo;t leave enough room. Whether to drop the legend at that size or lower the target is still an open decision, and I&rsquo;d rather show that than hide it.
+          </p>
+        ),
+      },
+      {
+        type: 'chapter',
+        label: 'What engineering got',
+        heading: 'Rules they can build from',
+        body: <p>Designing the rules was half of it. The other half was giving our engineers everything they needed to build them.</p>,
+      },
+      {
+        type: 'cards',
+        items: [
+          { title: 'An engineering write-up', body: 'The rules, plus a table of edge cases by size.' },
+          { title: '8 asks for the SDK', body: 'The main one: a layout priority, or a minimum chart area, built into the SDK itself.' },
+          { title: '4 bugs found', body: 'A category axis hiding all its labels instead of some, the first date clipped at the left edge, overprinting stack totals, and the donut total disappearing when small.' },
+          { title: 'A live prototype', body: 'All 70 charts at every width, with each fix switchable, to compare with the SDK today.' },
+        ],
+      },
+    ],
+  },
+  {
     id: 'swatchmaker',
     v2: true,
     teaser: 'See any paints together before you buy.',
