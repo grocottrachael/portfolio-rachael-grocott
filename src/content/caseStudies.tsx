@@ -39,6 +39,8 @@ export type Block =
   /* Geckoboard: a customer dashboard from before, redrawn with made-up data */
   | { type: 'dashBefore'; caption?: string }
   | { type: 'dashAfter'; caption?: string }
+  /* Charts at any size: the give-way order, drawn */
+  | { type: 'giveWay'; caption?: string }
   | { type: 'gallery'; eyebrow?: string; heading?: string; body?: React.ReactNode; images: Img[] };
 
 export type CaseStudy = {
@@ -515,6 +517,10 @@ export const caseStudies: CaseStudy[] = [
             <p>The title, legend and source are never removed, because a chart without them can&rsquo;t be trusted. And anything cut short or moved can still be read in full behind the ⓘ.</p>
           </>
         ),
+      },
+      {
+        type: 'giveWay',
+        caption: 'The same order, drawn. Numbers show when each part steps aside, and the chart always keeps its 60%.',
       },
       {
         type: 'text',
