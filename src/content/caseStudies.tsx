@@ -795,7 +795,7 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'chapter',
         label: 'The problem',
-        heading: 'Numbers in five places, and the loudest one was flattering',
+        heading: 'Our data was scattered and misleading',
         body: (
           <>
             <p>
@@ -810,7 +810,7 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'chapter',
         label: 'Every day',
-        heading: 'One page that answers “who’s using the SDK?”',
+        heading: 'A daily adoption dashboard',
         body: (
           <p>
             I built a dashboard that brings npm installs, docs reads, website visitors and usage into one place, and refreshes itself every weekday morning. It leads with what matters: a key insight, and what to do next.
@@ -834,7 +834,7 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'chapter',
         label: 'Every week',
-        heading: 'A receipt people actually read',
+        heading: 'A weekly team receipt',
         body: (
           <>
             <p>
@@ -855,7 +855,7 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'chapter',
         label: 'Acting on it',
-        heading: 'Redesigning get started around what the data showed',
+        heading: 'Redesigning the get started page',
         body: (
           <>
             <p>
@@ -888,7 +888,7 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'chapter',
         label: 'The result',
-        heading: 'More people reading the agent docs',
+        heading: 'Agent docs reads rose 70%',
         body: (
           <>
             <p>
@@ -903,7 +903,7 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'chapter',
         label: 'How I worked',
-        heading: 'Make the data easy to act on',
+        heading: 'Making data easy to act on',
         body: (
           <>
             <p><strong>Be honest about the numbers.</strong> Separate real use from noise, and say when something is a signal rather than proof.</p>
