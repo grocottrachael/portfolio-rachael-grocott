@@ -1,44 +1,49 @@
 {
-      "name": "Portfolio with Interactive Agent",
-      "version": "0.1.0",
-      "private": true,
-      "dependencies": {
-            "@graphysdk/react": "^1.9.0-beta.1794311629999",
-            "@tiptap/core": "^3.33.1",
-            "@tiptap/extension-bold": "^3.33.1",
-            "@tiptap/extension-document": "^3.33.1",
-            "@tiptap/extension-hard-break": "^3.33.1",
-            "@tiptap/extension-heading": "^3.33.1",
-            "@tiptap/extension-italic": "^3.33.1",
-            "@tiptap/extension-link": "^3.33.1",
-            "@tiptap/extension-paragraph": "^3.33.1",
-            "@tiptap/extension-text": "^3.33.1",
-            "@tiptap/extension-text-align": "^3.33.1",
-            "@tiptap/extension-text-style": "^3.33.1",
-            "@tiptap/extension-underline": "^3.33.1",
-            "@tiptap/extensions": "^3.33.1",
-            "@tiptap/pm": "^3.33.1",
-            "@tiptap/react": "^3.33.1",
-            "@vercel/analytics": "^1.5.0",
-            "@vercel/speed-insights": "^1.2.0",
-            "clsx": "*",
-            "lucide-react": "^0.487.0",
-            "motion": "*",
-            "react": "^19.3.1",
-            "react-dom": "^19.3.1",
-            "tailwind-merge": "*"
-      },
-      "devDependencies": {
-            "@tailwindcss/postcss": "^4.1.17",
-            "@types/node": "^20.10.0",
-            "@vitejs/plugin-react-swc": "^3.10.2",
-            "autoprefixer": "^10.4.22",
-            "postcss": "^8.5.6",
-            "tailwindcss": "^4.1.17",
-            "vite": "6.3.5"
-      },
-      "scripts": {
-            "dev": "vite",
-            "build": "vite build"
-      }
+  "name": "Portfolio with Interactive Agent",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@graphysdk/react": "file:vendor/graphysdk/graphysdk-react-1.9.0-beta.1794311629999.tgz",
+    "@tiptap/core": "^3.33.1",
+    "@tiptap/extension-bold": "^3.33.1",
+    "@tiptap/extension-document": "^3.33.1",
+    "@tiptap/extension-hard-break": "^3.33.1",
+    "@tiptap/extension-heading": "^3.33.1",
+    "@tiptap/extension-italic": "^3.33.1",
+    "@tiptap/extension-link": "^3.33.1",
+    "@tiptap/extension-paragraph": "^3.33.1",
+    "@tiptap/extension-text": "^3.33.1",
+    "@tiptap/extension-text-align": "^3.33.1",
+    "@tiptap/extension-text-style": "^3.33.1",
+    "@tiptap/extension-underline": "^3.33.1",
+    "@tiptap/extensions": "^3.33.1",
+    "@tiptap/pm": "^3.33.1",
+    "@tiptap/react": "^3.33.1",
+    "@vercel/analytics": "^1.5.0",
+    "@vercel/speed-insights": "^1.2.0",
+    "clsx": "*",
+    "lucide-react": "^0.487.0",
+    "motion": "*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "*"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "@types/node": "^20.10.0",
+    "@vitejs/plugin-react-swc": "^3.10.2",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17",
+    "vite": "6.3.5"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "overrides": {
+    "@graphysdk/react-renderer": "file:vendor/graphysdk/graphysdk-react-renderer-1.9.0-beta.1794311629999.tgz",
+    "@graphysdk/viz-engine": "file:vendor/graphysdk/graphysdk-viz-engine-1.9.0-beta.1794311629999.tgz",
+    "@graphysdk/telemetry": "file:vendor/graphysdk/graphysdk-telemetry-1.9.0-beta.1794311629999.tgz"
+  }
 }
