@@ -113,12 +113,12 @@ const projects: Project[] = [
     live: true,
     bg: C.accent,
     span: 'col-span-2 md:col-span-2',
-    summary: 'Editable charts for developers and their AI agents. I designed the SDK experience and used data to drive growth.',
+    summary: 'Editable charts for developers and their AI agents. I design the SDK experience and use data to drive growth.',
     summaryLinks: (
       <>
-        Editable charts for developers and their AI agents. I designed{' '}
+        Editable charts for developers and their AI agents. I design{' '}
         <InlineLink to="/work/graphy-sdk">the SDK experience</InlineLink> and{' '}
-        <InlineLink to="/work/graphy-data">used data to drive growth</InlineLink>.
+        <InlineLink to="/work/graphy-data">use data to drive growth</InlineLink>.
       </>
     ),
     story: (

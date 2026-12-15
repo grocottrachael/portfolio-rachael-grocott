@@ -113,8 +113,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The context',
-        heading: 'Five years, a few pivots, and a new audience',
+        heading: 'The context: five years and a few pivots',
         body: (
           <>
             <p>
@@ -126,8 +125,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The work I’m proudest of',
-        heading: 'Point and edit, and the default look',
+        heading: 'Point and edit, and the default chart theme',
         body: (
           <p>
             Instead of hunting through side panels, you click any part of a chart and its controls appear right there. I built a working prototype to win buy-in, and it became one of our strongest sales demos. I also set the default look every chart starts from, in five rounds.
@@ -142,8 +140,7 @@ export const caseStudies: CaseStudy[] = [
       { type: 'cta', to: '/work/graphy-sdk', label: 'Read the full SDK story' },
       {
         type: 'chapter',
-        label: 'Most recent project',
-        heading: 'Charts at any size',
+        heading: 'Most recent project: charts at any size',
         body: (
           <p>
             Charts get dropped into all kinds of spaces, like a fixed-size slide, and at small sizes the chart itself was disappearing. I built a test bed of 70 real charts, then designed a fixed order for what gives way first. Passing charts went from 39 to 62.
@@ -158,8 +155,7 @@ export const caseStudies: CaseStudy[] = [
       { type: 'cta', to: '/work/graphy-responsive', label: 'Read how I did it' },
       {
         type: 'chapter',
-        label: 'Day to day',
-        heading: 'Using data to make informed growth decisions',
+        heading: 'Day to day: using data to make growth decisions',
         body: (
           <p>
             I built a daily dashboard and a weekly receipt so the whole team knew what was working, then used what they showed to redesign our get started page. Agent docs reads rose 70% the week after.
@@ -211,8 +207,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The context',
-        heading: 'Nearly six years, a few pivots, and a new audience',
+        heading: 'The context: six years and a few pivots',
         body: (
           <>
             <p>
@@ -242,8 +237,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The work I’m proudest of',
-        heading: 'Point and edit',
+        heading: 'Point and edit: editing charts by clicking on them',
         body: (
           <>
             <p>
@@ -285,8 +279,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Getting buy-in',
-        heading: 'A prototype instead of a debate',
+        heading: 'Getting buy-in with a working prototype',
         body: (
           <>
             <p>
@@ -300,8 +293,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Just shipped',
-        heading: 'Annotating, made freeform',
+        heading: 'Just shipped: freeform annotations',
         body: (
           <>
             <p>
@@ -322,8 +314,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The default',
-        heading: 'Setting the look every developer gets',
+        heading: 'Designing the default chart theme',
         body: (
           <>
             <p>
@@ -397,8 +388,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Taste into standards',
-        heading: 'Rules, not “make it nicer”',
+        heading: 'Turning design feedback into written rules',
         body: (
           <>
             <p>
@@ -427,8 +417,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'How I work',
-        heading: 'I design on top of real charts',
+        heading: 'How I work: designing on real charts in code',
         body: (
           <>
             <p>
@@ -457,8 +446,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Results',
-        heading: 'Point and edit sells the product',
+        heading: 'The results',
         body: (
           <>
             <p>
@@ -508,8 +496,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The problem',
-        heading: 'Small charts were falling apart',
+        heading: 'The problem: small charts were unreadable',
         body: (
           <>
             <p>
@@ -552,8 +539,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Making it measurable',
-        heading: '70 charts and one pass rule',
+        heading: 'Measuring it: 70 charts and a pass rule',
         body: (
           <p>
             &ldquo;It looks broken&rdquo; is hard to fix and impossible to prove. So before designing anything, I built a test bed: 14 real SDK charts, from annotated columns and stacked bars to dense lines, donuts, heatmaps and a chart with 24 categories. Each one at five widths, from a phone to a full screen.
@@ -576,8 +562,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Five rounds',
-        heading: 'Specific feedback, specific changes',
+        heading: 'Five rounds of review',
         body: <p>Each round, the feedback was written down and answered with a specific change. Nothing was shown until every chart had been checked by hand.</p>,
       },
       {
@@ -598,8 +583,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The give-way order',
-        heading: 'What steps aside, and when',
+        heading: 'The order things give way',
         body: (
           <>
             <p>The chart keeps 60% of the box height. When space runs out, things give way in this order:</p>
@@ -637,8 +621,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Edge cases',
-        heading: 'Where a simple rule isn’t enough',
+        heading: 'Edge cases',
         body: <p>Rules like this break at the edges, so I went looking for where. A few of them:</p>,
       },
       {
@@ -652,8 +635,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Shipping it in slices',
-        heading: 'An order engineers can actually build',
+        heading: 'A build order for engineering',
         body: (
           <>
             <p>The whole thing is too big to build at once, so I proposed an order where each step is useful on its own:</p>
@@ -669,8 +651,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The result',
-        heading: 'From 39 passing to 62',
+        heading: 'The result: 39 to 62 charts passing',
         body: (
           <p>
             Same 70 charts, same pass rule. With the SDK as it ships today, 39 pass. With the final rules, 62 do. At the smallest width, the charts get their space back:
@@ -722,8 +703,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'What engineering got',
-        heading: 'Rules they can build from',
+        heading: 'What I handed to engineering',
         body: <p>Designing the rules was half of it. The other half was giving our engineers everything they needed to build them.</p>,
       },
       {
@@ -737,8 +717,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'How I worked',
-        heading: 'What made it fast',
+        heading: 'How I worked',
         body: (
           <>
             <p>
@@ -951,8 +930,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The problem',
-        heading: 'Paint is hard to judge, wherever you look at it',
+        heading: 'The problem: paint colours are hard to judge',
         body: (
           <>
             <p>
@@ -981,8 +959,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Where it started',
-        heading: 'One prompt, at 4am',
+        heading: 'Where it started: a one-prompt prototype',
         body: (
           <>
             <p>
@@ -1020,8 +997,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Perfectionism',
-        heading: 'Every colour has to be the real colour',
+        heading: 'Using real colour data',
         body: (
           <>
             <p>
@@ -1049,8 +1025,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Delight',
-        heading: 'One key, endless pairings',
+        heading: 'Comparing colours with one key',
         body: (
           <>
             <p>
@@ -1086,8 +1061,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'AI in my day-to-day',
-        heading: 'Claude runs the marketing. I just say yes.',
+        heading: 'Automating the marketing with Claude',
         body: (
           <>
             <p>
@@ -1110,8 +1084,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Built with AI',
-        heading: 'From a one-shot to a product',
+        heading: 'Building it with AI',
         body: (
           <>
             <p>
@@ -1182,8 +1155,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The problem',
-        heading: 'There is no standard for a crochet pattern',
+        heading: 'The problem: crochet patterns have no standard',
         body: (
           <>
             <p>
@@ -1209,7 +1181,6 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'How might we',
         heading: 'Turning the problem into questions',
         body: (
           <p>
@@ -1250,8 +1221,7 @@ export const caseStudies: CaseStudy[] = [
       { type: 'quote', text: 'A wrong answer is worse than no answer.' },
       {
         type: 'chapter',
-        label: 'The work',
-        heading: 'One tap, one answer',
+        heading: 'The design: one tap, one answer',
         body: (
           <>
             <p>
@@ -1309,8 +1279,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Iterating',
-        heading: 'Not every pattern can be drawn',
+        heading: 'Iterating on stitch diagrams',
         body: (
           <p>
             The hardest bit by far was the diagrams, because drawing a pattern from its words alone means working out
@@ -1379,8 +1348,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The outcome',
-        heading: 'Live, and built to be trusted',
+        heading: 'The outcome',
         body: (
           <p>
             Knot a Problem is live at knotaproblem.app. Behind every answer it gives is a rule, and behind every rule is
@@ -1399,8 +1367,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'What I learned',
-        heading: 'If it’s easy for my granny, it’s easy for everyone',
+        heading: 'What I learned',
         body: (
           <>
             <p>
@@ -1460,8 +1427,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The problem',
-        heading: 'Every add took a second I didn’t have',
+        heading: 'The problem: slow food trackers',
         body: (
           <>
             <p>
@@ -1490,8 +1456,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Software that works for you',
-        heading: 'Built for one house, on purpose',
+        heading: 'Designing for one household',
         body: (
           <>
             <p>
@@ -1519,8 +1484,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Speed',
-        heading: 'Nothing waits',
+        heading: 'Speed: no waiting',
         body: (
           <>
             <p>
@@ -1552,8 +1516,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Accuracy',
-        heading: 'It knows what’s in our fridge',
+        heading: 'Accuracy: real food data',
         body: (
           <>
             <p>
@@ -1583,8 +1546,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Built for us',
-        heading: 'The things I care about, front and centre',
+        heading: 'Features we actually need',
         body: (
           <>
             <p>
@@ -1607,8 +1569,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Iteration',
-        heading: 'Using it every day is the best testing there is',
+        heading: 'Improving it through daily use',
         body: (
           <>
             <p>
@@ -1638,8 +1599,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'What’s next',
-        heading: 'Room for a few more households',
+        heading: 'What’s next',
         body: (
           <>
             <p>
@@ -1678,8 +1638,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The context',
-        heading: 'A design team spread across every squad',
+        heading: 'The context: working across every squad',
         body: (
           <>
             <p>
@@ -1696,8 +1655,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Design principles',
-        heading: 'What good looks like, decided together',
+        heading: 'Writing our design principles',
         body: (
           <>
             <p>
@@ -1739,8 +1697,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Design crits',
-        heading: 'Feedback with a format',
+        heading: 'Setting up design crits',
         body: (
           <p>
             I also set up regular design crits, with a template so anyone could run one. Before you share, you answer four questions, so everyone knows what kind of feedback you need. The level of detail you show sets the feedback you get: it&rsquo;s hard to talk about the experience when everyone&rsquo;s looking at the colours.
@@ -1767,7 +1724,6 @@ export const caseStudies: CaseStudy[] = [
       { type: 'quote', text: 'Walk in with a strong opinion, loosely held.' },
       {
         type: 'chapter',
-        label: 'The biggest project',
         heading: 'Rethinking the mobile app',
         body: (
           <>
@@ -1791,8 +1747,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The result',
-        heading: 'A team that designs together',
+        heading: 'The result',
         body: (
           <p>
             The principles and crits stuck. We had a shared language for design decisions, fewer debates, and a regular habit of showing work early. I was only at Trint for a few months before I joined Graphy, and I&rsquo;m proud of how much changed in that time.
@@ -1835,8 +1790,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The problem',
-        heading: 'Dashboards that were hard to read',
+        heading: 'The problem: dashboards were hard to read',
         body: (
           <p>
             We wanted our customers to make great dashboards: ones that look good, show what&rsquo;s related and what matters most, and that anyone walking past the TV can understand. A lot of them didn&rsquo;t.
@@ -1849,8 +1803,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Research',
-        heading: 'Twenty customers talked me through their dashboards',
+        heading: 'Research: 20 customer calls',
         body: (
           <>
             <p>
@@ -1890,7 +1843,6 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Testing the problem',
         heading: 'Could we fix it without building anything?',
         body: (
           <>
@@ -1910,8 +1862,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Sketching',
-        heading: 'Sketching with the people who knew more than me',
+        heading: 'Sketching with colleagues',
         body: (
           <>
             <p>
@@ -1945,8 +1896,7 @@ export const caseStudies: CaseStudy[] = [
       { type: 'hmw', items: ['show which metrics belong together, at a glance and from across the room?'] },
       {
         type: 'chapter',
-        label: 'Prototyping',
-        heading: 'Testing a lot, as a team of three',
+        heading: 'Prototyping and testing',
         body: (
           <>
             <p>
@@ -1975,8 +1925,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Shipping it',
-        heading: 'A problem: no sidebar',
+        heading: 'Shipping without the sidebar',
         body: (
           <>
             <p>
@@ -1995,8 +1944,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Result and reflection',
-        heading: 'A big reveal, not small steps',
+        heading: 'Result and reflection',
         body: (
           <>
             <p>
