@@ -106,9 +106,9 @@ export const caseStudies: CaseStudy[] = [
     ],
     link: { href: 'https://graphy.dev/', label: 'Visit graphy.dev' },
     jumps: [
-      { to: '/work/graphy-sdk', title: 'The SDK', stat: 'Point and edit, and the default look', bg: C.yellow },
-      { to: '/work/graphy-responsive', title: 'Charts at any size', stat: '39 → 62 charts passing', bg: C.blue },
-      { to: '/work/graphy-data', title: 'Using data for growth', stat: '+70% agent docs reads', bg: C.green },
+      { to: '/work/graphy-sdk', title: 'The SDK', stat: 'Editing charts by clicking on them, not hunting through panels', bg: C.yellow },
+      { to: '/work/graphy-responsive', title: 'Charts at any size', stat: 'Keeping charts readable in small spaces, like a slide', bg: C.blue },
+      { to: '/work/graphy-data', title: 'Using data for growth', stat: 'A team dashboard, and the page redesign it led to', bg: C.green },
     ],
     blocks: [
       {
