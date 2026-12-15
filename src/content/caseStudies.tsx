@@ -14,7 +14,7 @@ export type Img = { src: string; alt: string; w: number; h: number; bg?: string;
 export type Block =
   | { type: 'text'; eyebrow?: string; heading?: string; body: React.ReactNode }
   /* v2: a numbered chapter opener */
-  | { type: 'chapter'; label: string; heading: string; body?: React.ReactNode }
+  | { type: 'chapter'; label?: string; heading: string; body?: React.ReactNode }
   /* v2: "How might we…" statements */
   | { type: 'hmw'; items: string[] }
   /* v2: what we first thought, and what we learned */
@@ -772,7 +772,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Role', value: 'Designed and built both, then the redesign' },
       { label: 'When', value: 'Autumn 2026' },
       { label: 'Data from', value: 'npm, docs, website, cookbook and product usage' },
-      { label: 'Built with', value: 'Claude, refreshed every weekday' },
+      { label: 'Built with', value: 'Our own SDK and Claude, so it was dogfooding too' },
     ],
     tldr: {
       points: [
@@ -794,8 +794,7 @@ export const caseStudies: CaseStudy[] = [
     blocks: [
       {
         type: 'chapter',
-        label: 'The problem',
-        heading: 'Our data was scattered and misleading',
+        heading: 'The problem: our data was scattered and misleading',
         body: (
           <>
             <p>
@@ -809,12 +808,16 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Every day',
-        heading: 'A daily adoption dashboard',
+        heading: 'Every day: an adoption dashboard',
         body: (
+          <>
           <p>
             I built a dashboard that brings npm installs, docs reads, website visitors and usage into one place, and refreshes itself every weekday morning. It leads with what matters: a key insight, and what to do next.
           </p>
+          <p>
+            The charts in both the dashboard and the weekly receipt are made with our own SDK. So looking at them every day was also dogfooding: we used our product the way our customers did, and caught rough edges before they did.
+          </p>
+          </>
         ),
       },
       {
@@ -833,8 +836,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Every week',
-        heading: 'A weekly team receipt',
+        heading: 'Every week: a team receipt',
         body: (
           <>
             <p>
@@ -854,8 +856,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'Acting on it',
-        heading: 'Redesigning the get started page',
+        heading: 'Acting on it: redesigning the get started page',
         body: (
           <>
             <p>
@@ -887,8 +888,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'The result',
-        heading: 'Agent docs reads rose 70%',
+        heading: 'The result: agent docs reads rose 70%',
         body: (
           <>
             <p>
@@ -902,8 +902,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        label: 'How I worked',
-        heading: 'Making data easy to act on',
+        heading: 'How I worked: making data easy to act on',
         body: (
           <>
             <p><strong>Be honest about the numbers.</strong> Separate real use from noise, and say when something is a signal rather than proof.</p>

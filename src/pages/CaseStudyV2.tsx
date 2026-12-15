@@ -61,7 +61,7 @@ function Blocks({ block, bg, id, tight }: { block: Block; bg: string; id?: strin
     case 'chapter':
       return (
         <section id={id} className={`${measure} scroll-mt-10 pt-12 md:pt-20 first:pt-0`}>
-          <span className="chunky-tag" style={{ background: bg }}>{block.label}</span>
+          {block.label && <span className="chunky-tag" style={{ background: bg }}>{block.label}</span>}
           <h2 className="mt-1.5 font-display text-[30px] md:text-[40px] leading-[1.08] text-balance">{block.heading}</h2>
           {block.body && <div className={`${prose} mt-5`}>{block.body}</div>}
         </section>
