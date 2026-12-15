@@ -49,6 +49,8 @@ type Project = {
   /** grid placement when closed */
   span: string;
   summary: string;
+  /* a summary with links in it, shown under the title instead of inside the card's button */
+  summaryLinks?: React.ReactNode;
   /* fill: the picture fills the rest of the block (for the big block) */
   /* scene: a picture drawn in code, shown in place of the image at the image's shape */
   image?: { src: string; alt: string; className?: string; fill?: boolean; scene?: React.ReactNode };
@@ -111,7 +113,14 @@ const projects: Project[] = [
     live: true,
     bg: C.accent,
     span: 'col-span-2 md:col-span-2',
-    summary: 'Editable charts for developers and their AI agents. I design the developer experience.',
+    summary: 'Editable charts for developers and their AI agents. I designed the SDK experience and used data to drive growth.',
+    summaryLinks: (
+      <>
+        Editable charts for developers and their AI agents. I designed{' '}
+        <InlineLink to="/work/graphy">the SDK experience</InlineLink> and{' '}
+        <InlineLink to="/work/graphy-data">used data to drive growth</InlineLink>.
+      </>
+    ),
     story: (
       <>
         Graphy turns data into clear, beautiful stories. I&rsquo;m a Senior Product Designer on the SDK, which lets
@@ -235,6 +244,19 @@ function DragSticker({ cardRef, className, peel, children }: { cardRef: React.Re
   );
 }
 
+/* A link inside a card's text: goes to its own page without opening the card */
+function InlineLink({ to, children }: { to: string; children: React.ReactNode }) {
+  return (
+    <Link
+      to={to}
+      onClick={(e: React.MouseEvent) => e.stopPropagation()}
+      className="font-bold text-[var(--ink)] underline decoration-2 underline-offset-[3px] decoration-[var(--ink)]/30 hover:decoration-[var(--ink)]"
+    >
+      {children}
+    </Link>
+  );
+}
+
 export function HoverCta({ label, icon }: { label: string; icon: React.ReactNode }) {
   /* Just a round button with the icon: arrow for a case study, + for more, a corner arrow for a new tab */
   return (
@@ -308,8 +330,14 @@ function ProjectTile({ p, onOpen, cta }: { p: Project; onOpen: () => void; cta: 
         >
           {p.title}
         </span>
-        <span className={`${p.wordmark ? 'mt-1' : 'mt-3'} block text-[16px] leading-snug ${p.logoRight ? "max-w-[36ch]" : "max-w-[52ch]"} ${soft}`}>{p.summary}</span>
+        {!p.summaryLinks && (
+          <span className={`${p.wordmark ? 'mt-1' : 'mt-3'} block text-[16px] leading-snug ${p.logoRight ? "max-w-[36ch]" : "max-w-[52ch]"} ${soft}`}>{p.summary}</span>
+        )}
       </button>
+      )}
+      {p.summaryLinks && !p.linksOut && (
+        /* Outside the button, so the links can be real links. Clicking the text around them still opens the card */
+        <p className={`mt-3 text-[16px] leading-snug ${p.logoRight ? "max-w-[36ch]" : "max-w-[52ch]"} ${soft}`}>{p.summaryLinks}</p>
       )}
 
       <HoverCta {...cta} />
