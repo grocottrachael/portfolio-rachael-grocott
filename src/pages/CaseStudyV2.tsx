@@ -340,7 +340,9 @@ export function CaseStudyV2({ study }: { study: Study }) {
               ))}
             </dl>
             {study.jumps && (
-              <nav aria-label="Case studies" className="grid sm:grid-cols-3 gap-2.5">
+              <div>
+              <p className="font-display text-[19px] md:text-[21px] leading-tight mb-3">Three deep dives into my time there</p>
+              <nav aria-label="Three deep dives into my time there" className="grid sm:grid-cols-3 gap-2.5">
                 {study.jumps.map((j) => (
                   <Link
                     key={j.to}
@@ -356,6 +358,7 @@ export function CaseStudyV2({ study }: { study: Study }) {
                   </Link>
                 ))}
               </nav>
+              </div>
             )}
             <div className="flex flex-wrap items-center gap-3">
               {study.tldr && <Toggle tldr={tldr} setTldr={setTldr} />}
