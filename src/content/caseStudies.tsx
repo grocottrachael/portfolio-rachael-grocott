@@ -77,7 +77,7 @@ const cr = (name: string, alt: string): Img => ({ src: `/work/crumbs/${name}.web
 /* Charts at any size: screenshots from the test bed, each card showing a chart at two small sizes */
 const rSizes: Record<string, [number, number]> = {"annotated-after": [1358, 830], "annotated-before": [1358, 750], "hbar-after": [1358, 790], "hbar-before": [1358, 750], "multiline-after": [1358, 830], "stacked-after": [1358, 826], "stacked-before": [1358, 718], "testbed-before": [1530, 1304], "testbed-after": [1185, 1307]};
 const r = (name: string, alt: string): Img => ({ src: `/work/graphy-responsive/${name}.webp`, alt, w: rSizes[name][0], h: rSizes[name][1] });
-/* Data the team actually read: screenshots of the dashboard, the weekly receipt and the get started page */
+/* Using data to make informed growth decisions: screenshots of the dashboard, the weekly receipt and the get started page */
 const dSizes: Record<string, [number, number]> = {"dashboard": [2000, 1286], "getstarted-before": [2000, 1363], "getstarted-after": [2000, 1124], "receipt-wide": [2000, 1197]};
 const d = (name: string, alt: string): Img => ({ src: `/work/graphy-data/${name}.webp`, alt, w: dSizes[name][0], h: dSizes[name][1] });
 const g = (name: string, alt: string): Img => ({ src: `/work/graphy/${name}.webp`, alt, w: gSizes[name][0], h: gSizes[name][1] });
@@ -663,7 +663,7 @@ export const caseStudies: CaseStudy[] = [
     id: 'graphy-data',
     v2: true,
     teaser: 'A daily dashboard and a weekly receipt the team actually read, and the get started page they led me to redesign.',
-    title: 'Data the team actually read',
+    title: 'Using data to make informed growth decisions',
     madeFor: 'At Graphy',
     bg: C.accent,
     intro:
