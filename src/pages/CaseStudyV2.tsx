@@ -50,6 +50,14 @@ function Caption({ children }: { children: React.ReactNode }) {
 
 function Blocks({ block, bg, id, tight }: { block: Block; bg: string; id?: string; tight?: boolean }) {
   switch (block.type) {
+    case 'cta':
+      return (
+        <div className={`${measure} !mt-6`}>
+          <Link to={block.to} className="chunky inline-flex items-center gap-2">
+            {block.label} <ArrowRight className="w-4 h-4" aria-hidden />
+          </Link>
+        </div>
+      );
     case 'chapter':
       return (
         <section id={id} className={`${measure} scroll-mt-10 pt-12 md:pt-20 first:pt-0`}>
@@ -316,8 +324,8 @@ export function CaseStudyV2({ study }: { study: Study }) {
       <header className="p-3 md:p-5">
         <div className="px-5 py-8 md:py-14" style={{ background: study.bg }}>
           <div className="mx-auto max-w-[720px] flex flex-col gap-7">
-            <Link to="/" className="self-start inline-flex items-center gap-1.5 text-[15px] font-bold hover:underline underline-offset-4">
-              <ArrowLeft className="w-4 h-4" aria-hidden /> Rachael Grocott
+            <Link to={study.parent?.to ?? '/'} className="self-start inline-flex items-center gap-1.5 text-[15px] font-bold hover:underline underline-offset-4">
+              <ArrowLeft className="w-4 h-4" aria-hidden /> {study.parent?.label ?? 'Rachael Grocott'}
             </Link>
             <div>
               <h1 className=" font-display leading-[1.02] text-[40px] md:text-[60px]">{study.title}</h1>
@@ -331,6 +339,27 @@ export function CaseStudyV2({ study }: { study: Study }) {
                 </div>
               ))}
             </dl>
+            {study.jumps && (
+              <div>
+              <p className="font-display text-[19px] md:text-[21px] leading-tight mb-3">Three deep dives into my time there</p>
+              <nav aria-label="Three deep dives into my time there" className="grid sm:grid-cols-3 gap-2.5">
+                {study.jumps.map((j) => (
+                  <Link
+                    key={j.to}
+                    to={j.to}
+                    className="group flex flex-col justify-between gap-3 p-4 border-2 border-[var(--ink)] shadow-[0_3px_0_var(--ink)] transition-transform hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none"
+                    style={{ background: j.bg }}
+                  >
+                    <span>
+                      <span className="block font-display text-[19px] leading-tight">{j.title}</span>
+                      <span className="mt-1 block text-[14px] leading-snug">{j.stat}</span>
+                    </span>
+                    <ArrowRight className="w-4 h-4 self-end transition-transform group-hover:translate-x-0.5" aria-hidden />
+                  </Link>
+                ))}
+              </nav>
+              </div>
+            )}
             <div className="flex flex-wrap items-center gap-3">
               {study.tldr && <Toggle tldr={tldr} setTldr={setTldr} />}
               {study.link && (
