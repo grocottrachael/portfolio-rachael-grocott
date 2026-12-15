@@ -77,6 +77,9 @@ const cr = (name: string, alt: string): Img => ({ src: `/work/crumbs/${name}.web
 /* Charts at any size: screenshots from the test bed, each card showing a chart at two small sizes */
 const rSizes: Record<string, [number, number]> = {"annotated-after": [1358, 830], "annotated-before": [1358, 750], "hbar-after": [1358, 790], "hbar-before": [1358, 750], "multiline-after": [1358, 830], "stacked-after": [1358, 826], "stacked-before": [1358, 718], "testbed-before": [1530, 1304], "testbed-after": [1185, 1307]};
 const r = (name: string, alt: string): Img => ({ src: `/work/graphy-responsive/${name}.webp`, alt, w: rSizes[name][0], h: rSizes[name][1] });
+/* Data the team actually read: screenshots of the dashboard, the weekly receipt and the get started page */
+const dSizes: Record<string, [number, number]> = {"dashboard": [2000, 1286], "getstarted-before": [2000, 1363], "getstarted-after": [2000, 1124], "receipt-wide": [2000, 1197]};
+const d = (name: string, alt: string): Img => ({ src: `/work/graphy-data/${name}.webp`, alt, w: dSizes[name][0], h: dSizes[name][1] });
 const g = (name: string, alt: string): Img => ({ src: `/work/graphy/${name}.webp`, alt, w: gSizes[name][0], h: gSizes[name][1] });
 
 export const caseStudies: CaseStudy[] = [
@@ -651,6 +654,158 @@ export const caseStudies: CaseStudy[] = [
             <p>
               <strong>Check everything before review.</strong> From round four, every chart was checked by hand before it went back to the team.
             </p>
+          </>
+        ),
+      },
+    ],
+  },
+  {
+    id: 'graphy-data',
+    v2: true,
+    teaser: 'A daily dashboard and a weekly receipt the team actually read, and the get started page they led me to redesign.',
+    title: 'Data the team actually read',
+    madeFor: 'At Graphy',
+    bg: C.accent,
+    intro:
+      'At a team of seven, nobody owned analytics, and our numbers were scattered across npm, our docs and the website. I built a daily dashboard and a weekly receipt that turned them into one insight and one next step, then used what they showed to redesign our get started page.',
+    facts: [
+      { label: 'Role', value: 'Designed and built both, then the redesign' },
+      { label: 'When', value: 'Autumn 2026' },
+      { label: 'Data from', value: 'npm, docs, website, cookbook and product usage' },
+      { label: 'Built with', value: 'Claude, refreshed every weekday' },
+    ],
+    tldr: {
+      points: [
+        { label: 'The problem', body: 'Our numbers lived in five places, and the most visible one, npm downloads, flattered us, because every release we published counted as downloads.' },
+        { label: 'What I did', body: 'Built a dashboard that puts every source in one place and leads with a key insight and a next step, plus a weekly receipt with one insight for the whole team.' },
+        { label: 'Acting on it', body: 'The data showed developers were reaching for our AI agent path, so I redesigned the get started page around it: one clear default and one next step.' },
+        { label: 'The result', body: 'Comparing the week before the new page with the week after, agent docs reads rose 70%, from 493 to 836.' },
+      ],
+      stats: [
+        { value: '+70%', label: 'agent docs reads, the week before vs after the redesign' },
+        { value: '5', label: 'data sources in one place' },
+        { value: 'Daily', label: 'refreshed every weekday morning' },
+        { value: '1', label: 'insight and next step, front and centre' },
+      ],
+    },
+    blocks: [
+      {
+        type: 'chapter',
+        label: 'The problem',
+        heading: 'Numbers in five places, and the loudest one was flattering',
+        body: (
+          <>
+            <p>
+              As a team of seven, we had no analyst. Downloads were on npm, docs reads in Mintlify, website visits in another tool, and product usage somewhere else again. Most weeks nobody looked at all of them together.
+            </p>
+            <p>
+              The number everyone did look at, npm downloads, was misleading. Every time we published a new version, build servers re-downloaded it, so our busiest weeks were often just our busiest release weeks. I wanted us to make decisions on what developers were actually doing.
+            </p>
+          </>
+        ),
+      },
+      {
+        type: 'chapter',
+        label: 'Every day',
+        heading: 'One page that answers “who’s using the SDK?”',
+        body: (
+          <p>
+            I built a dashboard that brings npm installs, docs reads, website visitors and usage into one place, and refreshes itself every weekday morning. It leads with what matters: a key insight, and what to do next.
+          </p>
+        ),
+      },
+      {
+        type: 'figure',
+        images: [d('dashboard', 'The Graphy SDK adoption dashboard: a key insight and a next step at the top, then four panels for npm installs, installs on days with no release, docs views and site visitors, and a box to ask questions about the numbers')],
+        caption: 'The dashboard we checked every day. The top card says what changed and what to do about it.',
+      },
+      {
+        type: 'cards',
+        items: [
+          { title: 'Honest numbers', body: 'A separate panel counts installs only on days with no release, about 146 a day. That gave us a realistic ceiling on real installs, not the flattering total.' },
+          { title: 'An insight, then a next step', body: 'Every update leads with one finding and one action, like “Find out what ran on 7 Dec. Agent docs reads spiked that day too.”' },
+          { title: 'Ask it anything', body: 'Anyone on the team can ask questions in plain English, like “Is the SDK growing?”, and get an answer from the same data.' },
+          { title: 'No upkeep', body: 'It refreshes itself every weekday at 10am, so the numbers are always current without anyone remembering to update them.' },
+        ],
+      },
+      {
+        type: 'chapter',
+        label: 'Every week',
+        heading: 'A receipt people actually read',
+        body: (
+          <>
+            <p>
+              Dashboards are easy to ignore, so once a week I also made a receipt for the whole team. It led with one insight of the week, then listed last week&rsquo;s actions, who was away, the weather in each of our cities, and a joke.
+            </p>
+            <p>The jokes got people reading. The insight at the top is what kept them coming back.</p>
+            <p>
+              Early receipts led with npm downloads, like the one below. Once I saw how much our own releases inflated them, I switched the headline insight to docs reads and added a count of installs on days with no release to the dashboard.
+            </p>
+          </>
+        ),
+      },
+      {
+        type: 'figure',
+        images: [d('receipt-wide', 'Weekly receipt number 5: the insight of the week, that React SDK npm downloads hit 9.9k, up 68%, with a weekly chart, then actions from Monday’s kickoff, who is away, the weather in six cities, and a dad joke')],
+        caption: 'Receipt No. 05, from November: one insight up top, then the week’s actions, who’s away, the weather in each of our cities, and a joke.',
+      },
+      {
+        type: 'chapter',
+        label: 'Acting on it',
+        heading: 'Redesigning get started around what the data showed',
+        body: (
+          <>
+            <p>
+              The numbers kept pointing the same way: developers were increasingly asking their AI coding agents to add Graphy for them. But our get started page treated that path and the traditional install as equals, side by side, with a vague introduction, two identical Docs buttons and a large licensing block competing for attention.
+            </p>
+            <p>I redesigned it around one clear default, launched on 2 December.</p>
+          </>
+        ),
+      },
+      {
+        type: 'figure',
+        images: [d('getstarted-before', 'The old get started page: a vague introduction, two equal cards side by side for the AI agent and the React SDK, two Docs buttons, and a large licensing section')],
+        caption: 'Before: two equal paths, a vague introduction, and a lot competing for attention.',
+      },
+      {
+        type: 'figure',
+        images: [d('getstarted-after', 'The new get started page: a clear introduction, one card with AI agent and React SDK tabs that opens on the AI agent, one command, a Read the skill docs button, and a one-line licence note')],
+        caption: 'After: one card that opens on the AI agent path, one command, and one clear next step.',
+      },
+      {
+        type: 'cards',
+        numbered: true,
+        items: [
+          { title: 'Say what you’ll get', body: '“Two ways to your first chart: hand it to your coding agent, or install the React SDK yourself.”' },
+          { title: 'One default, not two equals', body: 'Tabs instead of side-by-side cards, opening on the path most people were taking.' },
+          { title: 'One next step', body: 'A single “Read the skill docs” button, with a lighter “No setup? Try it in Claude or Codex” for the curious.' },
+          { title: 'Get the licence out of the way', body: 'The licensing block shrank to one line under the card, so it informs without competing.' },
+        ],
+      },
+      {
+        type: 'chapter',
+        label: 'The result',
+        heading: 'More people reading the agent docs',
+        body: (
+          <>
+            <p>
+              Comparing the last full week before the new page with the first full week after it, agent docs reads rose 70%, from 493 to 836. We didn&rsquo;t A/B test it, so I&rsquo;d call that a strong signal rather than proof, and the dashboard kept watching.
+            </p>
+            <p>
+              Installs nearly doubled that week too, but over half came on a single day we couldn&rsquo;t yet explain, so I left that number out until we knew why. Knowing which numbers not to celebrate was as much a part of this as the charts.
+            </p>
+          </>
+        ),
+      },
+      {
+        type: 'chapter',
+        label: 'How I worked',
+        heading: 'Make the data easy to act on',
+        body: (
+          <>
+            <p><strong>Be honest about the numbers.</strong> Separate real use from noise, and say when something is a signal rather than proof.</p>
+            <p><strong>Lead with what to do.</strong> Every update ends in a next step, so data turns into decisions.</p>
+            <p><strong>Make it something people want to read.</strong> A dashboard nobody opens doesn&rsquo;t help, so the weekly receipt was designed to be read.</p>
           </>
         ),
       },
