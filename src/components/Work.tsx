@@ -117,7 +117,7 @@ const projects: Project[] = [
     summaryLinks: (
       <>
         Editable charts for developers and their AI agents. I designed{' '}
-        <InlineLink to="/work/graphy">the SDK experience</InlineLink> and{' '}
+        <InlineLink to="/work/graphy-sdk">the SDK experience</InlineLink> and{' '}
         <InlineLink to="/work/graphy-data">used data to drive growth</InlineLink>.
       </>
     ),

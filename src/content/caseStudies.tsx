@@ -41,6 +41,8 @@ export type Block =
   | { type: 'dashAfter'; caption?: string }
   /* Charts at any size: the give-way order, drawn */
   | { type: 'giveWay'; caption?: string }
+  /* a button into a deeper case study, sprinkled through an overview */
+  | { type: 'cta'; to: string; label: string }
   | { type: 'gallery'; eyebrow?: string; heading?: string; body?: React.ReactNode; images: Img[] };
 
 export type CaseStudy = {
@@ -54,6 +56,8 @@ export type CaseStudy = {
   blocks: Block[];
   /* v2 template */
   v2?: boolean;
+  /* a landing page this study belongs to: its back link goes there instead of home */
+  parent?: { to: string; label: string };
   /* one line about the project, for the Next case study card */
   teaser?: string;
   hero?: Img[];
@@ -85,6 +89,87 @@ const g = (name: string, alt: string): Img => ({ src: `/work/graphy/${name}.webp
 export const caseStudies: CaseStudy[] = [
   {
     id: 'graphy',
+    v2: true,
+    teaser: 'Five years of editable, AI-native charts: the SDK, my most recent project, and the data behind it.',
+    title: 'Graphy',
+    madeFor: 'Currently working here',
+    bg: C.accent,
+    intro:
+      'Editable, AI-native charts that developers and their AI agents put into their own products. I lead design at Graphy, and I’ve helped steer it through every pivot, from a web app to an SDK. This is the short version, with the full stories linked along the way.',
+    facts: [
+      { label: 'Role', value: 'Senior Product Designer' },
+      { label: 'At Graphy', value: 'Since April 2021' },
+      { label: 'The team', value: 'Seven of us: two founders, three engineers, a marketer and me' },
+      { label: 'I work in', value: 'Claude, on the real SDK' },
+    ],
+    link: { href: 'https://graphy.dev/', label: 'Visit graphy.dev' },
+    blocks: [
+      {
+        type: 'chapter',
+        label: 'The context',
+        heading: 'Five years, a few pivots, and a new audience',
+        body: (
+          <>
+            <p>
+              When I joined, the team was building something big behind closed doors. I brought in user testing, we started small, and we followed what we learned all the way to an SDK: charts that developers, and the AI agents they build, can drop into their own products.
+            </p>
+            <p>As a team of seven, designing for developers meant owning the whole experience, from the editing their users get to the website that brings them in.</p>
+          </>
+        ),
+      },
+      {
+        type: 'chapter',
+        label: 'The work I’m proudest of',
+        heading: 'Point and edit, and the default look',
+        body: (
+          <p>
+            Instead of hunting through side panels, you click any part of a chart and its controls appear right there. I built a working prototype to win buy-in, and it became one of our strongest sales demos. I also set the default look every chart starts from, in five rounds.
+          </p>
+        ),
+      },
+      {
+        type: 'figure',
+        images: [{ src: '/work/graphy/editor-shot.webp', alt: 'The Graphy editor: a bar chart with a bar selected and its colour and thickness controls open beside it', w: 1702, h: 920, cutout: true }],
+        caption: 'Point and edit: click a bar and change it right there.',
+      },
+      { type: 'cta', to: '/work/graphy-sdk', label: 'Read the full SDK story' },
+      {
+        type: 'chapter',
+        label: 'Most recent project',
+        heading: 'Charts at any size',
+        body: (
+          <p>
+            Charts get dropped into all kinds of spaces, like a fixed-size slide, and at small sizes the chart itself was disappearing. I built a test bed of 70 real charts, then designed a fixed order for what gives way first. Passing charts went from 39 to 62.
+          </p>
+        ),
+      },
+      {
+        type: 'figure',
+        images: [r('testbed-after', 'The responsiveness test bed: nine charts at 375 pixels wide, each passing its target')],
+        caption: 'The test bed at 375px, with my rules switched on.',
+      },
+      { type: 'cta', to: '/work/graphy-responsive', label: 'Read how I did it' },
+      {
+        type: 'chapter',
+        label: 'Day to day',
+        heading: 'Using data to make informed growth decisions',
+        body: (
+          <p>
+            I built a daily dashboard and a weekly receipt so the whole team knew what was working, then used what they showed to redesign our get started page. Agent docs reads rose 70% the week after.
+          </p>
+        ),
+      },
+      {
+        type: 'figure',
+        images: [d('dashboard', 'The Graphy SDK adoption dashboard, with a key insight and four panels of numbers')],
+        caption: 'The adoption dashboard we checked every day.',
+      },
+      { type: 'cta', to: '/work/graphy-data', label: 'Read the data story' },
+    ],
+  },
+  {
+    id: 'graphy-sdk',
+    parent: { to: '/work/graphy', label: 'Graphy' },
     v2: true,
     teaser: 'Editable, AI-native charts for developers and their AI agents. My current work.',
     title: 'Graphy SDK',
@@ -379,6 +464,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'graphy-responsive',
+    parent: { to: '/work/graphy', label: 'Graphy' },
     v2: true,
     teaser: 'Charts that still work when they’re tiny: measured on 70 charts, from 39 passing to 62.',
     title: 'Charts at any size',
@@ -661,6 +747,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'graphy-data',
+    parent: { to: '/work/graphy', label: 'Graphy' },
     v2: true,
     teaser: 'A daily dashboard and a weekly receipt the team actually read, and the get started page they led me to redesign.',
     title: 'Using data to make informed growth decisions',

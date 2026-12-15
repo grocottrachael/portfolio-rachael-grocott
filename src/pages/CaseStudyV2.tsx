@@ -50,6 +50,14 @@ function Caption({ children }: { children: React.ReactNode }) {
 
 function Blocks({ block, bg, id, tight }: { block: Block; bg: string; id?: string; tight?: boolean }) {
   switch (block.type) {
+    case 'cta':
+      return (
+        <div className={`${measure} !mt-6`}>
+          <Link to={block.to} className="chunky inline-flex items-center gap-2">
+            {block.label} <ArrowRight className="w-4 h-4" aria-hidden />
+          </Link>
+        </div>
+      );
     case 'chapter':
       return (
         <section id={id} className={`${measure} scroll-mt-10 pt-12 md:pt-20 first:pt-0`}>
@@ -316,8 +324,8 @@ export function CaseStudyV2({ study }: { study: Study }) {
       <header className="p-3 md:p-5">
         <div className="px-5 py-8 md:py-14" style={{ background: study.bg }}>
           <div className="mx-auto max-w-[720px] flex flex-col gap-7">
-            <Link to="/" className="self-start inline-flex items-center gap-1.5 text-[15px] font-bold hover:underline underline-offset-4">
-              <ArrowLeft className="w-4 h-4" aria-hidden /> Rachael Grocott
+            <Link to={study.parent?.to ?? '/'} className="self-start inline-flex items-center gap-1.5 text-[15px] font-bold hover:underline underline-offset-4">
+              <ArrowLeft className="w-4 h-4" aria-hidden /> {study.parent?.label ?? 'Rachael Grocott'}
             </Link>
             <div>
               <h1 className=" font-display leading-[1.02] text-[40px] md:text-[60px]">{study.title}</h1>
