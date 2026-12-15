@@ -339,6 +339,24 @@ export function CaseStudyV2({ study }: { study: Study }) {
                 </div>
               ))}
             </dl>
+            {study.jumps && (
+              <nav aria-label="Case studies" className="grid sm:grid-cols-3 gap-2.5">
+                {study.jumps.map((j) => (
+                  <Link
+                    key={j.to}
+                    to={j.to}
+                    className="group flex flex-col justify-between gap-3 p-4 border-2 border-[var(--ink)] shadow-[0_3px_0_var(--ink)] transition-transform hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none"
+                    style={{ background: j.bg }}
+                  >
+                    <span>
+                      <span className="block font-display text-[19px] leading-tight">{j.title}</span>
+                      <span className="mt-1 block text-[14px] leading-snug">{j.stat}</span>
+                    </span>
+                    <ArrowRight className="w-4 h-4 self-end transition-transform group-hover:translate-x-0.5" aria-hidden />
+                  </Link>
+                ))}
+              </nav>
+            )}
             <div className="flex flex-wrap items-center gap-3">
               {study.tldr && <Toggle tldr={tldr} setTldr={setTldr} />}
               {study.link && (
