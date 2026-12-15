@@ -63,7 +63,7 @@ export type CaseStudy = {
   /* one line about the project, for the Next case study card */
   teaser?: string;
   hero?: Img[];
-  tldr?: { points: { label: string; body: React.ReactNode }[]; stats?: { value: string; label: string }[] };
+  tldr?: { points: { label: string; body: React.ReactNode }[]; stats?: { value: string; label: string }[]; images?: Img[] };
 };
 
 const knotSizes: Record<string, [number, number]> = {"tap-a-row": [918, 922], "the-key": [918, 914], "plain-words": [1600, 636], "diagrams": [1600, 697], "your-place": [918, 723], "your-size": [1392, 715], "your-hook": [918, 820], "yarns": [920, 850]};
@@ -203,6 +203,9 @@ export const caseStudies: CaseStudy[] = [
         { value: '5', label: 'rounds to land the default theme' },
         { value: '16', label: 'published chart themes' },
         { value: '7', label: 'people on the whole team' },
+      ],
+      images: [
+        { src: '/work/graphy/editor-shot.webp', alt: 'Point and edit: a bar chart with a bar selected and its colour and thickness controls open beside it', w: 1702, h: 920, cutout: true },
       ],
     },
     blocks: [
@@ -498,6 +501,9 @@ export const caseStudies: CaseStudy[] = [
         { value: '70', label: 'charts per test run' },
         { value: '12', label: 'SDK asks and bugs for engineering' },
       ],
+      images: [
+        r('testbed-after', 'The test bed at 375 pixels wide with the rules switched on: nine charts, each passing its target'),
+      ],
     },
     blocks: [
       {
@@ -781,6 +787,9 @@ export const caseStudies: CaseStudy[] = [
         { value: 'Daily', label: 'refreshed every weekday morning' },
         { value: '1', label: 'insight and next step, front and centre' },
       ],
+      images: [
+        d('dashboard', 'The Graphy SDK adoption dashboard, with a key insight and four panels of numbers'),
+      ],
     },
     blocks: [
       {
@@ -933,6 +942,11 @@ export const caseStudies: CaseStudy[] = [
         { value: '10', label: 'UK paint brands' },
         { value: '34', label: 'scraping scripts' },
         { value: '4,600', label: 'colour descriptions written' },
+      ],
+      images: [
+        sm('phone-1', 'Dulux Roasted Pumpkin 6 above Valspar Rhubarb and Custard, on a phone'),
+        sm('phone-2', 'Valspar Green Willow above Dulux Chalky Downs 5'),
+        sm('phone-3', 'Valspar Kidney Bean above Farrow & Ball Middle Ground'),
       ],
     },
     blocks: [
@@ -1160,6 +1174,10 @@ export const caseStudies: CaseStudy[] = [
         { value: '88', label: 'test files' },
         { value: '4', label: 'kinds of real pattern studied' },
         { value: '2', label: 'months, first commit to live' },
+      ],
+      images: [
+        k('tap-a-row', 'Tap a row for the help you need: a pattern row with Save my place, Diagram and Explain'),
+        k('the-key', 'The Key: every stitch this pattern uses, explained in UK terms'),
       ],
     },
     blocks: [
@@ -1427,6 +1445,11 @@ export const caseStudies: CaseStudy[] = [
         { label: 'What I did', body: 'Designed and built our own: snap a plate and Claude works it out, nothing animates in your way, and it flags ultra-processed and high FODMAP food.' },
         { label: 'What I learned', body: 'Using it every day shows you things no spec would. The logging sheet and the phone keyboard took four goes to get right, including putting it back how it was.' },
         { label: 'The result', body: 'We log with it every day. It went from first version to on our phones in two days, and it’s had 49 updates since.' },
+      ],
+      images: [
+        cr('diary', 'The Crumbs diary: today’s meals, with calories and a running total for the day'),
+        cr('kitchen', 'The kitchen: foods we eat often, ready to add in one tap'),
+        cr('progress-last', 'Progress: calories over the last few weeks against the daily target'),
       ],
       stats: [
         { value: '0', label: 'animations to wait for' },
@@ -1805,6 +1828,9 @@ export const caseStudies: CaseStudy[] = [
         { value: '36', label: 'widgets on one dashboard, all the same size' },
         { value: '12', label: 'years old: the interface we updated' },
         { value: '3', label: 'of us on the team' },
+      ],
+      images: [
+        { src: '/work/geckoboard/prototypes.webp', alt: 'Our prototype site: a long list of interactive prototypes next to screenshots of them', w: 2000, h: 1499, cutout: true },
       ],
     },
     blocks: [

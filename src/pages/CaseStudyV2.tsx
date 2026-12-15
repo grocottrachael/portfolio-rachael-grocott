@@ -384,6 +384,7 @@ export function CaseStudyV2({ study }: { study: Study }) {
                   </div>
                 ))}
               </dl>
+              {study.tldr.images && <Blocks block={{ type: 'figure', images: study.tldr.images }} bg={study.bg} />}
               {study.tldr.stats && <Stats items={study.tldr.stats} bg={study.bg} />}
               <button type="button" className="chunky" onClick={() => { setTldr(false); window.scrollTo({ top: 0 }); }}>
                 Read the full story <ArrowRight className="w-4 h-4" aria-hidden />
