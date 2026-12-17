@@ -31,6 +31,11 @@
 ::selection {
   background: var(--c-yellow);
 }
+/* On the coloured header cards the yellow can vanish (Knot a Problem's is yellow), so highlight in ink there */
+header ::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
 
 /* Palette: the original rachaelgrocott.com colours, softened, with aubergine instead of black */
 :root {
