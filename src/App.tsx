@@ -17,7 +17,7 @@ function Pill({ children, bg, to }: { children: React.ReactNode; bg: string; to?
   return (
     <Link
       to={to}
-      className={`${cls} text-[var(--ink)] underline decoration-1 underline-offset-[3px] decoration-[var(--ink)]/40 hover:decoration-[var(--ink)] hover:decoration-2 transition-[text-decoration-color]`}
+      className={`${cls} text-[var(--ink)] transition-[filter] hover:brightness-95`}
       style={{ background: bg }}
     >
       {children}
