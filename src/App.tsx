@@ -71,7 +71,7 @@ function Home() {
 
         <div>
           <p className="text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
-            I&rsquo;m a Senior Product Designer at Graphy. I make <Pill bg="#DDD3F7" to="/work/geckoboard">complex things simple</Pill>,
+            I&rsquo;m a Product Designer at Graphy. I make <Pill bg="#DDD3F7" to="/work/geckoboard">complex things simple</Pill>,
             ship them fast, then <Pill bg="#F2D9DF" to="/work/graphy-data">use the data</Pill> to keep improving them till they&rsquo;re{' '}
             genuinely <Pill bg="#F7E6B5" to="/work/swatchmaker">useful and beautiful</Pill>.
           </p>
