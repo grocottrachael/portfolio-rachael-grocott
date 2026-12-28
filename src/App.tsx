@@ -73,15 +73,11 @@ function Home() {
           <p className="mt-5 text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
             I&rsquo;ve spent 13 years designing everything from a trading platform used by the world&rsquo;s major banks
             to an AI SDK. I work closely with CEOs and product leads on what to build and why, and I&rsquo;ve introduced
-            design systems, principles and crits.
+            design systems, principles, crits and the dashboards a team uses to see what&rsquo;s working.
           </p>
           <p className="mt-5 text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
             I design in working code on the real product, with AI doing the building and me setting the bar.
             Engineers get a pull request, not a mockup.
-          </p>
-          <p className="mt-5 text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
-            I&rsquo;m also a bit data mad. I check my side projects&rsquo; stats every day, and at Graphy I built the
-            team two places to check theirs: a live dashboard and a weekly receipt.
           </p>
         </div>
 
