@@ -913,13 +913,13 @@ export const caseStudies: CaseStudy[] = [
         { label: 'The problem', body: 'A paint colour’s true tone is hard to judge. Screenshots scattered through my Figma files, and tester pots that look nothing like on the wall.' },
         { label: 'What I did', body: 'Designed and built a way to see any paints side by side: over 5,000 real colours from ten UK brands, shuffled with the spacebar.' },
         { label: 'What I learned', body: 'My first one-shot looked right, but every colour in it was made up. Real data had to come first, so I scrape every brand’s own colours, and still do.' },
-        { label: 'The result', body: 'Live at swatchmaker.uk. Claude posts to Instagram for me every day, and by reading what worked and doubling down, one reel reached 175k views and followers went from 14 to 780 in nine days.' },
+        { label: 'The result', body: 'Live at swatchmaker.uk. Claude posts to Instagram for me every day, and by reading what worked and doubling down, one reel reached 171k views and followers went from 44 to 780 in nine days.' },
       ],
       stats: [
         { value: '5,000+', label: 'real paint colours' },
         { value: '10', label: 'UK paint brands' },
-        { value: '175k', label: 'views on one Instagram reel' },
-        { value: '14 → 780', label: 'Instagram followers in nine days' },
+        { value: '171k', label: 'views on one Instagram reel' },
+        { value: '44 → 780', label: 'Instagram followers in nine days' },
       ],
       images: [
         sm('phone-1', 'Dulux Roasted Pumpkin 6 above Valspar Rhubarb and Custard, on a phone'),
@@ -1061,25 +1061,32 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        heading: 'Marketing: an agent that posts, and data that shows what works',
+        heading: 'Marketing: directing an agent, and letting the data decide',
         body: (
           <>
             <p>
-              Posting every day is a whole job in itself, so I handed it to Claude. I connected it to the Instagram API
-              and built it the tools to do it properly, so it renders each post from the live app (which means a
-              palette on Instagram always matches the site), writes the caption, tags every paint brand and keeps a log
-              so a pairing never repeats. Every day it brings me the post and I say yes or no, or point it somewhere new.
+              Posting every day is a whole job in itself, so I gave the day-to-day to a Claude agent. It&rsquo;s connected
+              to the Instagram API, renders every post from the live app so the colours always match the site, writes
+              the captions, tags every brand, and logs what it&rsquo;s posted. Nothing goes out without my yes.
+            </p>
+            <p>
+              But I&rsquo;m the creative director, not a button. I set the goal (followers and visitors to the site), the
+              rules (every post has to answer something people actually search for) and the design (every post is the
+              app itself). When something&rsquo;s off, I say so, and the agent writes my feedback into its playbook, like
+              &ldquo;titles too big, doesn&rsquo;t look refined&rdquo; or &ldquo;they all feel too beigey now&rdquo;.
+              Over seven weeks that playbook has grown to nearly 400 lines of my rules, so the standard holds without
+              me repeating myself.
             </p>
             <p>
               Because posting costs me almost nothing, I could test lots of ideas and let the numbers decide. For over a
-              month, daily palette posts got almost nothing, usually 0 to 2 likes. But the occasional post about cheaper
-              lookalikes, like Farrow &amp; Ball colours matched to Dulux and Valspar, did a little better each time.
+              month, daily palette posts got almost nothing: about 3 views each. Then a post comparing Farrow &amp; Ball
+              colours with cheaper lookalikes got 110. Small numbers, but a clear signal, so I doubled down.
             </p>
             <p>
-              So I doubled down. I turned the lookalike idea into reels, and the next one, Farrow &amp; Ball colours and
-              their closest Dulux lookalikes, reached 175k views. Since then every post leads with a problem people
-              actually have, like &ldquo;Love Lick, but not the price?&rdquo; or &ldquo;North-facing room feeling cold
-              and grey?&rdquo;. Followers went from 14 to 780 in nine days.
+              The next one, Farrow &amp; Ball colours and their closest Dulux lookalikes, reached 171,093 views, was
+              saved 2,300 times and brought in 624 new followers on its own. Since then every post leads with a problem
+              people actually search for, like &ldquo;What goes with Hague Blue?&rdquo; or &ldquo;Best paint colours for
+              north-facing rooms&rdquo;. Followers went from 44 to 780 in nine days.
             </p>
             <p>
               The other big channel is a person. After the Product Hunt launch, a designer in my community asked to link
@@ -1092,11 +1099,16 @@ export const caseStudies: CaseStudy[] = [
       {
         type: 'stats',
         items: [
-          { value: '0–2', label: 'likes on a typical daily palette post' },
-          { value: '175k', label: 'views on the first lookalike reel' },
-          { value: '14 → 780', label: 'followers in nine days' },
-          { value: '1', label: 'yes or no from me each day' },
+          { value: '~3', label: 'views on a typical daily palette post' },
+          { value: '171k', label: 'views on the first lookalike reel' },
+          { value: '44 → 780', label: 'followers in nine days' },
+          { value: '2.3k', label: 'saves on that one reel' },
         ],
+      },
+      {
+        type: 'figure',
+        images: [{ src: '/work/swatchmaker/reel-insights.webp', alt: 'Instagram reel insights for Farrow & Ball vs Dulux lookalikes: 362 likes, 36 reposts, 2.3K saves, 171,093 views, 107,058 viewers, 9 seconds average watch time and 624 follows', w: 1184, h: 1737 }],
+        caption: 'The reel that took off: a Farrow & Ball to Dulux lookalike chart, made and posted by my agent.',
       },
       {
         type: 'chapter',
