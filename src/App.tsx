@@ -68,7 +68,8 @@ function Home() {
         <div>
           <p className="text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
             I&rsquo;m a Senior Product Designer at Graphy. I make <Pill bg={C.accent}>complex things simple</Pill>,
-            ship them fast, then polish them till they&rsquo;re <Pill bg={C.yellow}>genuinely beautiful</Pill>.
+            ship them fast, then <Pill bg={C.pink}>use the data</Pill> to keep improving them till they&rsquo;re{' '}
+            <Pill bg={C.yellow}>genuinely beautiful</Pill>.
           </p>
           <p className="mt-5 text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
             I&rsquo;ve spent 13 years designing everything from a trading platform used by the world&rsquo;s major banks
