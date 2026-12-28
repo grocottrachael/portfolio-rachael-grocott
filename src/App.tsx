@@ -79,6 +79,10 @@ function Home() {
             I design in working code on the real product, with AI doing the building and me setting the bar.
             Engineers get a pull request, not a mockup.
           </p>
+          <p className="mt-5 text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
+            I&rsquo;m also a bit data mad. I check my side projects&rsquo; stats every day, and at Graphy I built the
+            team two places to check theirs: a live dashboard and a weekly receipt.
+          </p>
         </div>
 
         {/* Email, LinkedIn and GitHub as three quiet icons; the flower's speech bubble does the hiya */}
