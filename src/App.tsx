@@ -71,12 +71,12 @@ function Home() {
 
         <div>
           <p className="text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
-            I&rsquo;m a Senior Product Designer at Graphy. I make <Pill bg="#DDD3F7" to="/work/geckoboard">complex things simple</Pill>,
+            I&rsquo;m a Product Designer with 13 years&rsquo; experience, currently at Graphy. I make <Pill bg="#DDD3F7" to="/work/geckoboard">complex things simple</Pill>,
             ship them fast, then <Pill bg="#F2D9DF" to="/work/graphy-data">use the data</Pill> to keep improving them till they&rsquo;re{' '}
             genuinely <Pill bg="#F7E6B5" to="/work/swatchmaker">useful and beautiful</Pill>.
           </p>
           <p className="mt-5 text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
-            I&rsquo;ve spent 13 years designing everything from a trading platform used by the world&rsquo;s major banks
+            I&rsquo;ve designed everything from a trading platform used by the world&rsquo;s major banks
             to an AI SDK. I work closely with CEOs and product leads on what to build and why, and I&rsquo;ve introduced
             design systems, principles, crits and the dashboards a team uses to see what&rsquo;s working.
           </p>

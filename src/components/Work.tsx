@@ -123,7 +123,7 @@ const projects: Project[] = [
     ),
     story: (
       <>
-        Graphy turns data into clear, beautiful stories. I&rsquo;m a Senior Product Designer on the SDK, which lets
+        Graphy turns data into clear, beautiful stories. I&rsquo;m the Product Designer on the SDK, which lets
         developers and their AI agents put editable charts into their own products. I design the developer
         experience, and I own the design of graphy.dev.
       </>
