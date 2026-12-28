@@ -913,13 +913,13 @@ export const caseStudies: CaseStudy[] = [
         { label: 'The problem', body: 'A paint colour’s true tone is hard to judge. Screenshots scattered through my Figma files, and tester pots that look nothing like on the wall.' },
         { label: 'What I did', body: 'Designed and built a way to see any paints side by side: over 5,000 real colours from ten UK brands, shuffled with the spacebar.' },
         { label: 'What I learned', body: 'My first one-shot looked right, but every colour in it was made up. Real data had to come first, so I scrape every brand’s own colours, and still do.' },
-        { label: 'The result', body: 'Live at swatchmaker.uk. Most traffic comes from a wallpaper company that links to it, and Claude posts a palette to Instagram every day.' },
+        { label: 'The result', body: 'Live at swatchmaker.uk. Claude posts to Instagram for me every day, and by reading what worked and doubling down, one reel reached 175k views and followers went from 14 to 780 in nine days.' },
       ],
       stats: [
         { value: '5,000+', label: 'real paint colours' },
         { value: '10', label: 'UK paint brands' },
-        { value: '34', label: 'scraping scripts' },
-        { value: '4,600', label: 'colour descriptions written' },
+        { value: '175k', label: 'views on one Instagram reel' },
+        { value: '14 → 780', label: 'Instagram followers in nine days' },
       ],
       images: [
         sm('phone-1', 'Dulux Roasted Pumpkin 6 above Valspar Rhubarb and Custard, on a phone'),
@@ -1061,26 +1061,42 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         type: 'chapter',
-        heading: 'Automating the marketing with Claude',
+        heading: 'Marketing: an agent that posts, and data that shows what works',
         body: (
           <>
             <p>
               Posting every day is a whole job in itself, so I handed it to Claude. I connected it to the Instagram API
               and built it the tools to do it properly, so it renders each post from the live app (which means a
               palette on Instagram always matches the site), writes the caption, tags every paint brand and keeps a log
-              so a pairing never repeats. Every day it brings me the post and all I have to do is say yes or no.
+              so a pairing never repeats. Every day it brings me the post and I say yes or no, or point it somewhere new.
             </p>
             <p>
-              The same setup makes reels, recording the real app on a phone, taps and all. That’s taken SwatchMaker
-              onto TikTok, where my second post got 230 views on day two.
+              Because posting costs me almost nothing, I could test lots of ideas and let the numbers decide. For over a
+              month, daily palette posts got almost nothing, usually 0 to 2 likes. But the occasional post about cheaper
+              lookalikes, like Farrow &amp; Ball colours matched to Dulux and Valspar, did a little better each time.
             </p>
             <p>
-              The best channel so far is actually a person though. After the Product Hunt launch, a designer in my
-              community asked to link to SwatchMaker from his wife’s wallpaper company, Living Quarters, so customers
-              can find paints to go with their wallpaper. That link sends most of my traffic.
+              So I doubled down. I turned the lookalike idea into reels, and the next one, Farrow &amp; Ball colours and
+              their closest Dulux lookalikes, reached 175k views. Since then every post leads with a problem people
+              actually have, like &ldquo;Love Lick, but not the price?&rdquo; or &ldquo;North-facing room feeling cold
+              and grey?&rdquo;. Followers went from 14 to 780 in nine days.
+            </p>
+            <p>
+              The other big channel is a person. After the Product Hunt launch, a designer in my community asked to link
+              to SwatchMaker from his wife&rsquo;s wallpaper company, Living Quarters, so customers can find paints to go
+              with their wallpaper.
             </p>
           </>
         ),
+      },
+      {
+        type: 'stats',
+        items: [
+          { value: '0–2', label: 'likes on a typical daily palette post' },
+          { value: '175k', label: 'views on the first lookalike reel' },
+          { value: '14 → 780', label: 'followers in nine days' },
+          { value: '1', label: 'yes or no from me each day' },
+        ],
       },
       {
         type: 'chapter',
