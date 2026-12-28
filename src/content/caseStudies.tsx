@@ -1078,37 +1078,35 @@ export const caseStudies: CaseStudy[] = [
               me repeating myself.
             </p>
             <p>
-              Because posting costs me almost nothing, I could test lots of ideas and let the numbers decide. For over a
-              month, daily palette posts got almost nothing: about 3 views each. Then a post comparing Farrow &amp; Ball
-              colours with cheaper lookalikes got 110. Small numbers, but a clear signal, so I doubled down.
-            </p>
-            <p>
-              The next one, Farrow &amp; Ball colours and their closest Dulux lookalikes, reached 171,093 views, was
-              saved 2,300 times and brought in 624 new followers on its own. Since then every post leads with a problem
-              people actually search for, like &ldquo;What goes with Hague Blue?&rdquo; or &ldquo;Best paint colours for
-              north-facing rooms&rdquo;. Followers went from 44 to 780 in nine days.
-            </p>
-            <p>
-              The other big channel is a person. After the Product Hunt launch, a designer in my community asked to link
-              to SwatchMaker from his wife&rsquo;s wallpaper company, Living Quarters, so customers can find paints to go
-              with their wallpaper.
+              Because posting costs me almost nothing, I can test lots of ideas and let the numbers decide what I do
+              next. This is what the data told me, and what I changed.
             </p>
           </>
         ),
       },
       {
+        type: 'cards',
+        numbered: true,
+        items: [
+          { title: 'Palette posts got about 3 views each', body: 'So I stopped making them the main post. They now fill the gaps, a couple a week.' },
+          { title: 'A lookalike post got 110 views', body: 'A small number, but a clear signal, so I doubled down. The next one reached 171k views and brought in 624 followers.' },
+          { title: 'Saves were 5× likes', body: 'People keep these as a reference, so I made lists they can save, with everything on screen at once rather than revealed in a video.' },
+          { title: '41% of TikTok views came from search', body: 'So every post now answers something people actually search for, like “What goes with Hague Blue?”' },
+          { title: 'A partner wallpaper post got about 500 views', body: 'Search-led posts grew followers far faster, so partner posts stay a small extra.' },
+          { title: '67% of profile visitors followed, 13% went on to the app', body: 'The weak step is getting people to the site, so that’s what I’m fixing next: a bio link that goes straight to the page matching the post.' },
+        ],
+      },
+      {
         type: 'stats',
         items: [
-          { value: '~3', label: 'views on a typical daily palette post' },
-          { value: '171k', label: 'views on the first lookalike reel' },
           { value: '44 → 780', label: 'followers in nine days' },
-          { value: '2.3k', label: 'saves on that one reel' },
+          { value: '171k', label: 'views on the best reel' },
         ],
       },
       {
         type: 'figure',
         images: [{ src: '/work/swatchmaker/reel-insights.webp', alt: 'Instagram reel insights for Farrow & Ball vs Dulux lookalikes: 362 likes, 36 reposts, 2.3K saves, 171,093 views, 107,058 viewers, 9 seconds average watch time and 624 follows', w: 1184, h: 1737 }],
-        caption: 'The reel that took off: a Farrow & Ball to Dulux lookalike chart, made and posted by my agent.',
+        caption: 'The reel that took off: a Farrow & Ball to Dulux lookalike list, made by my agent after the first lookalike post showed promise.',
       },
       {
         type: 'chapter',
