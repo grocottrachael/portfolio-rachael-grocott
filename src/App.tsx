@@ -4,20 +4,24 @@ import { MailMark, LinkedinMark, GithubMark } from './components/Marks';
 import { Work } from './components/Work';
 import { C, Flower, Heart, HiyaBubble } from './components/Shapes';
 import profileImage from './assets/rachael-avatar.webp';
-import { usePath } from './router';
+import { usePath, Link } from './router';
 import { caseStudies } from './content/caseStudies';
 import { CaseStudy } from './pages/CaseStudy';
 import { CaseStudyV2 } from './pages/CaseStudyV2';
 import { Experience } from './pages/Experience';
 
-function Pill({ children, bg }: { children: React.ReactNode; bg: string }) {
+function Pill({ children, bg, to }: { children: React.ReactNode; bg: string; to?: string }) {
+  const cls = 'whitespace-nowrap px-[0.12em] -mx-[0.06em]';
+  if (!to) return <span className={cls} style={{ background: bg }}>{children}</span>;
+  /* A highlight that's also a link to the case study that proves it */
   return (
-    <span
-      className="whitespace-nowrap px-[0.12em] -mx-[0.06em]"
+    <Link
+      to={to}
+      className={`${cls} text-[var(--ink)] underline decoration-1 underline-offset-[3px] decoration-[var(--ink)]/40 hover:decoration-[var(--ink)] hover:decoration-2 transition-[text-decoration-color]`}
       style={{ background: bg }}
     >
       {children}
-    </span>
+    </Link>
   );
 }
 
@@ -67,9 +71,9 @@ function Home() {
 
         <div>
           <p className="text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
-            I&rsquo;m a Senior Product Designer at Graphy. I make <Pill bg={C.accent}>complex things simple</Pill>,
-            ship them fast, then <Pill bg={C.pink}>use the data</Pill> to keep improving them till they&rsquo;re{' '}
-            <Pill bg={C.yellow}>genuinely beautiful</Pill>.
+            I&rsquo;m a Senior Product Designer at Graphy. I make <Pill bg="#DDD3F7" to="/work/geckoboard">complex things simple</Pill>,
+            ship them fast, then <Pill bg="#F2D9DF" to="/work/graphy-data">use the data</Pill> to keep improving them till they&rsquo;re{' '}
+            genuinely <Pill bg="#F7E6B5" to="/work/swatchmaker">useful and beautiful</Pill>.
           </p>
           <p className="mt-5 text-[17px] md:text-[clamp(15px,1.05vw,18px)] leading-relaxed text-[var(--ink-soft)]">
             I&rsquo;ve spent 13 years designing everything from a trading platform used by the world&rsquo;s major banks
